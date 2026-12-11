@@ -331,6 +331,10 @@ quicksight:
         - updatedashboardpermissions
         - updatetemplatepermissions
         - updatedashboardpermissions
+    # AWS documentation and the AWS Service Reference list these as Read
+    Read:
+        - describedatasetpermissions
+        - describedatasourcepermissions
 ram:
     # AWS documentation lists these as "Write"
     Permissions management:
@@ -511,3 +515,52 @@ workspaces:
     # AWS documentation lists these as "Write"
     Tagging:
         - deletetags
+aoss:
+    # AWS documentation lists these as "Tagging, Write"; the AWS Service Reference marks them IsTaggingOnly
+    Tagging:
+        - tagresource
+        - untagresource
+cloudhsm:
+    # AWS documentation lists these as "Permissions management, Write"
+    Permissions management:
+        - deleteresourcepolicy
+        - putresourcepolicy
+mediaconnect:
+    # AWS documentation lists these as "Permissions management, Write"
+    Permissions management:
+        - grantflowentitlements
+        - revokeflowentitlement
+        - updateflowentitlement
+odb:
+    # AWS documentation and the AWS Service Reference list these as List
+    List:
+        - listautonomousdatabasecharactersets
+        - listautonomousdatabaseclones
+        - listautonomousdatabasepeers
+        - listautonomousdatabaseversions
+        - listautonomousvirtualmachines
+        - listdbservers
+        - listdbsystemshapes
+        - listgiversions
+        - listsystemversions
+omics:
+    # AWS documentation lists these as "Permissions management, Write"
+    Permissions management:
+        - deletes3accesspolicy
+        - puts3accesspolicy
+organizations:
+    # AWS documentation lists these as "Permissions management, Write"
+    Permissions management:
+        - attachpolicy
+        - deleteresourcepolicy
+        - detachpolicy
+        - putresourcepolicy
+        - updatepolicy
+payments:
+    # AWS documentation and the AWS Service Reference list this as Read
+    Read:
+        - getpaymentinstrument
+sts:
+    # AWS documentation and the AWS Service Reference list this as Write
+    Write:
+        - getfederationtoken
