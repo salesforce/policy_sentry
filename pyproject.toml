@@ -24,9 +24,9 @@ classifiers = [
 ]
 dynamic = [ "version" ]
 dependencies = [
-  "beautifulsoup4>=4.14.0,<5.0.0",
+  "beautifulsoup4>=4.15.0,<5.0.0",
   "click>=8.1.0,<9.0.0",
-  "orjson>=3.11.0,<4.0.0",
+  "meteorjson>=3.13.0,<4.0.0",     # replacing orjson for now
   "pyyaml>=6.0.0,<7.0.0",
   "requests>=2.33.0,<3.0.0",
   "schema>=0.7.0,<0.8.0",
@@ -42,7 +42,7 @@ scripts.policy_sentry = "policy_sentry.bin.cli:main"
 [dependency-groups]
 dev = [
   "coverage>=7.13.0,<8.0.0",
-  "prek>=0.5.10,<0.6.0",
+  "prek>=0.6.1,<0.7.0",
   "pytest>=9.0.0,<10.0.0",
   "rust-just>=1.48.0,<2.0.0",
   "types-beautifulsoup4>=4.12.0,<5.0.0",
@@ -71,6 +71,13 @@ build.targets.sdist.exclude = [
 
 [tool.uv]
 required-version = ">=0.11.0"
+audit.ignore = [
+  # these CVEs belong to `soupsieve <=4.0.0` and used by `beautifulsoup4`.
+  # this version is only used when running on Python <3.11.5
+  "GHSA-7g44-g9rc-x53w",
+  "GHSA-6655-6qjp-jx7x",
+  "GHSA-mmhr-3c5m-f64f",
+]
 
 [tool.ruff]
 target-version = "py310"
