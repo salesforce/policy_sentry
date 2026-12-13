@@ -26,6 +26,10 @@ from __future__ import annotations
 
 import functools
 import logging
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from collections.abc import Iterable
 
 logger = logging.getLogger(__name__)
 
@@ -44,7 +48,7 @@ def _get_prefixes_for_action(action: str) -> list[str]:
 
 # Adapted version of policyuniverse's _get_denied_prefixes_from_desired, here:
 # https://github.com/Netflix-Skunkworks/policyuniverse/blob/master/policyuniverse/expander_minimizer.py#L101
-def get_denied_prefixes_from_desired(desired_actions: list[str], all_actions: set[str]) -> set[str]:  # pylint: disable=missing-function-docstring
+def get_denied_prefixes_from_desired(desired_actions: Iterable[str], all_actions: set[str]) -> set[str]:  # pylint: disable=missing-function-docstring
     """
     Adapted version of policyuniverse's _get_denied_prefixes_from_desired, here: https://github.com/Netflix-Skunkworks/policyuniverse/blob/master/policyuniverse/expander_minimizer.py#L101
     """
@@ -54,20 +58,10 @@ def get_denied_prefixes_from_desired(desired_actions: list[str], all_actions: se
     }
 
 
-# Adapted version of policyuniverse's _check_permission_length. We are commenting out the skipping prefix message
-# https://github.com/Netflix-Skunkworks/policyuniverse/blob/master/policyuniverse/expander_minimizer.py#L111
-def check_min_permission_length(permission: str, minchars: int | None = None) -> bool:  # pylint: disable=missing-function-docstring
-    """
-    Adapted version of policyuniverse's _check_permission_length. We are commenting out the skipping prefix message
-    https://github.com/Netflix-Skunkworks/policyuniverse/blob/master/policyuniverse/expander_minimizer.py#L111
-    """
-    return bool(minchars and permission and len(permission) < int(minchars))
-
-
 # This is a condensed version of policyuniverse's minimize_statement_actions, changed for our purposes.
 # https://github.com/Netflix-Skunkworks/policyuniverse/blob/master/policyuniverse/expander_minimizer.py#L123
 def minimize_statement_actions(
-    desired_actions: list[str], all_actions: set[str], minchars: int | None = None
+    desired_actions: Iterable[str], all_actions: set[str], minchars: int | None = None
 ) -> list[str]:  # pylint: disable=missing-function-docstring
     """
     This is a condensed version of policyuniverse's minimize_statement_actions, changed for our purposes.
@@ -75,17 +69,12 @@ def minimize_statement_actions(
     """
     minimized_actions = set()
 
-    desired_actions = [x.lower() for x in desired_actions]
+    desired_actions = {x.lower() for x in desired_actions}
     desired_services = {f"{action.split(':')[0]}:" for action in desired_actions}
-    filtered_actions = set()
-    for action in all_actions:
-        for service in desired_services:
-            if action.startswith(service):
-                filtered_actions.add(action)
-                break
+    service_prefixes = tuple(desired_services)
+    filtered_actions = {action for action in all_actions if action.startswith(service_prefixes)}
 
     denied_prefixes = get_denied_prefixes_from_desired(desired_actions, filtered_actions)
-    desired_action_set = set(desired_actions)
     for action in desired_actions:
         if action in denied_prefixes:
             # print("Action is a denied prefix. Action: {}".format(action))
@@ -94,14 +83,14 @@ def minimize_statement_actions(
 
         found_prefix = False
         prefixes = _get_prefixes_for_action(action)
-        permission_start = len(prefixes[0])
+        permission_start = len(prefixes[0]) + (minchars - 1 if minchars else 0)
         for prefix in prefixes:
             permission = prefix[permission_start:]
-            if check_min_permission_length(permission, minchars=minchars):
+            if not permission:
                 continue
             # If the action name is not empty
-            if prefix not in denied_prefixes and permission:
-                minimized_actions.add(prefix if prefix in desired_action_set else f"{prefix}*")
+            if prefix not in denied_prefixes:
+                minimized_actions.add(prefix if prefix in desired_actions else f"{prefix}*")
                 found_prefix = True
                 break
 
