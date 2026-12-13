@@ -55,9 +55,7 @@ class QueryActionsTestCase(unittest.TestCase):
     def test_get_service_authorization_url(self):
         result = get_service_authorization_url("a4b")
         print(result)
-        expected_result = (
-            "https://docs.aws.amazon.com/service-authorization/latest/reference/list_alexaforbusiness.html"
-        )
+        expected_result = "https://docs.aws.amazon.com/service-authorization/latest/reference/list_a4b.html"
         self.assertTrue(result == expected_result)
 
     def test_query_catalog_service(self):

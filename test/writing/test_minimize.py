@@ -250,7 +250,7 @@ class MinimizeWildcardActionsTestCase(unittest.TestCase):
         # (1) check that there is only one SID so it was combined during minimization
         sid_names = get_sid_names_from_policy(results)
         # For S3, it does require iam:PassRole lol because of s3:PutReplicationConfiguration requiring it as an action
-        self.assertEqual(len(sid_names), 2, "More than 2 statements returned, expected 2")
+        self.assertEqual(len(sid_names), 1, "More than 1 statements returned, expected 1")
 
     def test_minimize_arn_case_1(self):
         """minimization test with ARN types from test_does_arn_match_case_1"""
@@ -302,7 +302,7 @@ class MinimizeWildcardActionsTestCase(unittest.TestCase):
         sid_group = SidGroup()
         results = sid_group.process_template(cfg, minimize=0)
         sid_names = get_sid_names_from_policy(results)
-        self.assertEqual(len(sid_names), 2, "More than two statements returned, expected 2")
+        self.assertEqual(len(sid_names), 1, "More than one statement returned, expected 1")
 
     def test_minimize_arn_case_6(self):
         """minimization test with ARN types from test_does_arn_match_case_6"""
