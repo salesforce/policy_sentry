@@ -53,6 +53,15 @@ class QueryArnsTestCase(unittest.TestCase):
         raw_arn = "arn:${Partition}:cloud9:${Region}:${Account}:environment:${ResourceId}"
         self.assertTrue(get_resource_type_name_with_raw_arn(raw_arn), "environment")
 
+    def test_get_matching_raw_arns_dynamodb_table_names_matching_resource_keywords(self):
+        for table_name in ("backup", "index", "stream"):
+            with self.subTest(table_name=table_name):
+                arn = f"arn:aws:dynamodb:us-east-1:123456789012:table/{table_name}"
+                self.assertEqual(
+                    get_matching_raw_arns(arn),
+                    ["arn:${Partition}:dynamodb:${Region}:${Account}:table/${TableName}"],
+                )
+
     def test_get_matching_raw_arn(self):
         """querying.arns.get_matching_raw_arns"""
         self.assertEqual(

@@ -142,6 +142,19 @@ class ArnsTestCase(unittest.TestCase):
         self.assertFalse(does_arn_match(this_arn, backup))
         self.assertFalse(does_arn_match(this_arn, global_table))
 
+    def test_dynamodb_table_names_matching_resource_keywords(self):
+        table = "arn:${Partition}:dynamodb:${Region}:${Account}:table/${TableName}"
+        for resource_type, resource_name in (
+            ("backup", "BackupName"),
+            ("index", "IndexName"),
+            ("stream", "StreamLabel"),
+        ):
+            with self.subTest(resource_type=resource_type):
+                arn = f"arn:aws:dynamodb:us-east-1:123456789012:table/{resource_type}"
+                subresource = f"{table}/{resource_type}/${{{resource_name}}}"
+                self.assertTrue(does_arn_match(arn, table))
+                self.assertFalse(does_arn_match(arn, subresource))
+
     def test_parse_arn(self):
         """util.arns.parse_arn: Ensure that invalid ARNs raise a proper exception message"""
         with self.assertRaises(Exception):
