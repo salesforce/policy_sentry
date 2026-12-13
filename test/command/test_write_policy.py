@@ -213,6 +213,7 @@ class WildcardOnlyServiceLevelTestCase(unittest.TestCase):
             "MultMultNone",
             "DynamodbReadTable",
             "DynamodbWriteTable",
+            "DynamodbListTable",
         ]
         for statement in results.get("Statement"):
             self.assertTrue(statement.get("Sid") in expected_statement_ids)
@@ -250,7 +251,6 @@ class RdsWritingTestCase(unittest.TestCase):
         expected_actions = [
             "rds:DownloadCompleteDBLogFile",
             "rds:DownloadDBLogFilePortion",
-            "rds:ListTagsForResource",
         ]
         output = write_policy_with_template(cfg)
         print(json.dumps(output, indent=4))

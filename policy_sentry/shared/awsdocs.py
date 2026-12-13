@@ -298,7 +298,7 @@ def create_database(destination_directory: str | Path, access_level_overrides_fi
                 resource_cell = 2
 
                 while rowspan > 0:
-                    if len(cells) == 3 or len(cells) == 5:
+                    if len(cells) == 2 or len(cells) == 5:
                         # ec2:RunInstances contains a few "scenarios" which start in the
                         # description field, len(cells) is 5.
                         # I'm ignoring these as I don't know how to handle them.
