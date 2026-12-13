@@ -85,7 +85,7 @@ def initialize(
     """
 
     # importing 'awsdocs' is quite pricey, when it is actually only used for initialize the IAM DB
-    from policy_sentry.shared.awsdocs import (
+    from policy_sentry.shared.awsdocs import (  # ruff: ignore[import-outside-top-level]
         create_database,
         update_html_docs_directory,
     )

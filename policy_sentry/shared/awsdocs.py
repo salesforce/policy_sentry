@@ -261,7 +261,7 @@ def create_database(destination_directory: str | Path, access_level_overrides_fi
                     api_documentation_link = link.attrs.get("href")
                     logger.debug(api_documentation_link)
                     priv = chomp(link.text)
-                if priv == "":
+                if not priv:
                     priv = chomp(cells[0].text)
                 action_name = priv
                 description = chomp(cells[1].text)
@@ -311,7 +311,7 @@ def create_database(destination_directory: str | Path, access_level_overrides_fi
                         condition_keys = [
                             chomp(key_element.text)
                             for key_element in condition_keys_element.find_all("p")
-                            if condition_keys_element.text != ""
+                            if condition_keys_element.text
                         ]
 
                         # TODO: decide what to do with dependent_actions, which are not included in the docs anymore

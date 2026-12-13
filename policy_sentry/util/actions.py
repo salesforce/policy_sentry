@@ -11,7 +11,7 @@ def get_service_from_action(action: str) -> str:
     :param action: ec2:DescribeInstance
     :return: ec2
     """
-    service = action.split(":")[0]
+    service = action.split(":", maxsplit=1)[0]
     return service.lower()
 
 
