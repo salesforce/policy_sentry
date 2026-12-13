@@ -479,7 +479,7 @@ class SidGroup:
             cfg_wildcard = cfg.get("wildcard-only")
             if cfg_wildcard:
                 provided_wildcard_actions = cfg_wildcard.get("single-actions")
-                if provided_wildcard_actions and provided_wildcard_actions[0] != "":
+                if provided_wildcard_actions and provided_wildcard_actions[0]:
                     logger.debug(f"Requested wildcard-only actions: {provided_wildcard_actions}")
                     self.wildcard_only_single_actions = provided_wildcard_actions
 
@@ -553,7 +553,7 @@ class SidGroup:
             check_actions_schema(cfg)
             if "actions" in cfg:
                 cfg_actions = cfg["actions"]
-                if cfg_actions is not None and cfg_actions[0] != "":
+                if cfg_actions is not None and cfg_actions[0]:
                     self.add_by_list_of_actions(cfg_actions)
 
         return self.get_rendered_policy(minimize, effect=effect)
