@@ -1,0 +1,5756 @@
+<!DOCTYPE html>
+<html lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <title>
+   Actions, resources, and condition keys for AWS WAF - Service Authorization Reference
+  </title>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="/assets" name="assets_root"/>
+  <meta content="list_waf" name="target_state"/>
+  <meta content="list_waf" name="default_state"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="shortcut icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_waf.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_waf.md" rel="alternate" title="Markdown version" type="text/markdown"/>
+  <meta content="Lists all of the available service-specific operations, resources, actions, and condition keys that can be used in IAM policies to control access to AWS WAF." name="description"/>
+  <meta content="IAD" name="deployment_region"/>
+  <meta content="Service Authorization Reference" name="product"/>
+  <meta content="Service Authorization Reference" name="guide"/>
+  <meta content="Provides a list of the actions, resources, and condition keys supported by each AWS service that can be used in an IAM policy." name="abstract"/>
+  <meta content="en_us" name="guide-locale"/>
+  <meta content="toc-contents.json" name="tocs"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_waf.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_waf.html" hreflang="id-id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_waf.html" hreflang="id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_waf.html" hreflang="de-de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_waf.html" hreflang="de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_waf.html" hreflang="en-us" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_waf.html" hreflang="en" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_waf.html" hreflang="es-es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_waf.html" hreflang="es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_waf.html" hreflang="fr-fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_waf.html" hreflang="fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_waf.html" hreflang="it-it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_waf.html" hreflang="it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_waf.html" hreflang="ja-jp" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_waf.html" hreflang="ja" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_waf.html" hreflang="ko-kr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_waf.html" hreflang="ko" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_waf.html" hreflang="pt-br" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_waf.html" hreflang="pt" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_cn/service-authorization/latest/reference/list_waf.html" hreflang="zh-cn" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_tw/service-authorization/latest/reference/list_waf.html" hreflang="zh-tw" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_waf.html" hreflang="x-default" rel="alternate"/>
+  <meta content="Service Authorization Docs" name="feedback-item"/>
+  <meta content="Service Authorization Reference" name="this_doc_product"/>
+  <meta content="Service Authorization Reference" name="this_doc_guide"/>
+  <head xmlns="http://www.w3.org/1999/xhtml">
+   <script defer="" src="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.js">
+   </script>
+   <link href="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.css" rel="stylesheet"/>
+  </head>
+  <script data-config="{'appEntity':'aws-documentation','region':'us-east-1','service':'iam'}" defer="" id="awsc-panorama-bundle" src="https://prod.pa.cdn.uis.awsstatic.com/panorama-nav-init.js" type="text/javascript">
+  </script>
+  <meta id="panorama-serviceSubSection" value="Service Authorization Reference"/>
+  <meta id="panorama-serviceConsolePage" value="Actions, resources, and condition keys for AWS WAF"/>
+ </head>
+ <body class="awsdocs awsui">
+  <div class="awsdocs-container">
+   <p>
+    <a href="list_waf.md">
+     View a markdown version of this page
+    </a>
+   </p>
+   <awsdocs-header>
+   </awsdocs-header>
+   <awsui-app-layout class="awsui-util-no-gutters" header-selector="awsdocs-header" id="app-layout" navigation-change="$ctrl.onNavChange($event)" navigation-hide="false" navigation-open="$ctrl.navOpen" navigation-width="$ctrl.navWidth" ng-controller="ContentController as $ctrl" tools-change="$ctrl.onToolsChange($event)" tools-hide="$ctrl.hideTools" tools-open="$ctrl.toolsOpen" tools-width="$ctrl.toolsWidth">
+    <div dom-region="navigation" id="guide-toc">
+     <awsdocs-toc>
+     </awsdocs-toc>
+    </div>
+    <div dom-region="content" id="main-column" tabindex="-1">
+     <awsdocs-view class="awsdocs-view">
+      <div id="awsdocs-content">
+       <head>
+        <title>
+         Actions, resources, and condition keys for AWS WAF - Service Authorization Reference
+        </title>
+        <meta content="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_waf" name="pdf"/>
+        <meta content="https://repost.aws/tags/TAO7Z4bI5hQVWMiYFs34QhIA" name="forums"/>
+        <meta content="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service%20Authorization%20Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_waf.html" name="feedback"/>
+        <meta content="feedbackyes.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_waf.html" name="feedback-yes"/>
+        <meta content="feedbackno.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_waf.html" name="feedback-no"/>
+        <script type="application/ld+json">
+         {
+    "@context" : "https://schema.org",
+    "@type" : "BreadcrumbList",
+    "itemListElement" : [
+      {
+        "@type" : "ListItem",
+        "position" : 1,
+        "name" : "AWS",
+        "item" : "https://aws.amazon.com"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 2,
+        "name" : "Identity and Access Management",
+        "item" : "https://docs.aws.amazon.com/iam/index.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 3,
+        "name" : "Service Authorization Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 4,
+        "name" : "Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 5,
+        "name" : "Actions, resources, and condition keys for AWS services",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 6,
+        "name" : "Actions, resources, and condition keys for AWS WAF",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      }
+    ]
+}
+        </script>
+       </head>
+       <body>
+        <div id="main">
+         <div style="display: none">
+          <a href="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_waf" rel="noopener noreferrer" target="_blank" title="Open PDF">
+          </a>
+         </div>
+         <div class="breadcrumb" id="breadcrumbs">
+          <a href="/index.html">
+           Documentation
+          </a>
+          <a href="/iam/index.html">
+           Identity and Access Management
+          </a>
+          <a href="reference.html">
+           Service Authorization Reference
+          </a>
+         </div>
+         <div id="page-toc-src">
+          <a href="#list_waf-operations">
+           Operations
+          </a>
+          <a href="#list_waf-actions-as-permissions">
+           Actions
+          </a>
+          <a href="#list_waf-resources-for-iam-policies">
+           Resource types
+          </a>
+          <a href="#list_waf-policy-keys">
+           Condition keys
+          </a>
+         </div>
+         <div class="awsui-util-container" id="main-content">
+          <div id="main-col-body">
+           <awsdocs-language-banner data-service="$ctrl.pageService">
+           </awsdocs-language-banner>
+           <h1 class="topictitle" id="list_waf">
+            Actions, resources, and condition keys for AWS WAF
+           </h1>
+           <div class="awsdocs-page-header-container">
+            <awsdocs-page-header>
+            </awsdocs-page-header>
+            <awsdocs-filter-selector id="awsdocs-filter-selector">
+            </awsdocs-filter-selector>
+           </div>
+           <p>
+            AWS WAF (service prefix:
+            <code class="code">
+             waf
+            </code>
+            ) provides the following
+    service-specific operations, resources, actions, and condition keys for use in IAM permission
+    policies.
+           </p>
+           <p>
+            References:
+           </p>
+           <div class="itemizedlist">
+            <ul class="itemizedlist">
+             <li class="listitem">
+              <p>
+               Learn how to
+               <a href="https://docs.aws.amazon.com/waf/latest/developerguide/classic-waf-chapter.html">
+                configure this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View a list of the
+               <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_Operations_AWS_WAF.html">
+                API operations available for
+            this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               Learn how to secure this service and its resources by
+               <a href="https://docs.aws.amazon.com/waf/latest/developerguide/classic-waf-auth-and-access-control.html">
+                using IAM
+               </a>
+               permission policies.
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View the
+               <a href="https://servicereference.us-east-1.amazonaws.com/v1/waf/waf.json" rel="noopener noreferrer" target="_blank">
+                <span>
+                 programmatic service authorization
+            reference
+                </span>
+                <awsui-icon class="awsdocs-link-icon" name="external">
+                </awsui-icon>
+               </a>
+               for this service.
+              </p>
+             </li>
+            </ul>
+           </div>
+           <div class="highlights" id="inline-topiclist">
+            <h2 class="awsdocs-topiclist-title">
+             Topics
+            </h2>
+            <ul>
+             <li>
+              <p>
+               <a href="#list_waf-operations">
+                API operations defined by AWS WAF
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_waf-actions-as-permissions">
+                Actions defined by AWS WAF
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_waf-resources-for-iam-policies">
+                Resource types defined by AWS WAF
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_waf-policy-keys">
+                Condition keys for AWS WAF
+               </a>
+              </p>
+             </li>
+            </ul>
+           </div>
+           <h2 id="list_waf-operations">
+            API operations defined by AWS WAF
+           </h2>
+           <p>
+            The following table maps API operations to the IAM actions they authorize. Only condition keys that have static values for the given API and action are listed; for the full set of condition keys supported by each action, see the
+            <a href="#list_waf-actions-as-permissions">
+             Actions table
+            </a>
+            .
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e1">
+              <thead>
+               <tr>
+                <th>
+                 Operation
+                </th>
+                <th>
+                 IAM action
+                </th>
+                <th>
+                 Condition key
+                </th>
+                <th>
+                 Possible value(s)
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateByteMatchSet">
+                 </span>
+                 CreateByteMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateByteMatchSet">
+                  waf:CreateByteMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateGeoMatchSet">
+                 </span>
+                 CreateGeoMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateGeoMatchSet">
+                  waf:CreateGeoMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateIPSet">
+                 </span>
+                 CreateIPSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateIPSet">
+                  waf:CreateIPSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateRateBasedRule">
+                 </span>
+                 CreateRateBasedRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateRateBasedRule">
+                  waf:CreateRateBasedRule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-TagResource">
+                  waf:TagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateRegexMatchSet">
+                 </span>
+                 CreateRegexMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateRegexMatchSet">
+                  waf:CreateRegexMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateRegexPatternSet">
+                 </span>
+                 CreateRegexPatternSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateRegexPatternSet">
+                  waf:CreateRegexPatternSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateRule">
+                 </span>
+                 CreateRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateRule">
+                  waf:CreateRule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-TagResource">
+                  waf:TagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateRuleGroup">
+                 </span>
+                 CreateRuleGroup
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateRuleGroup">
+                  waf:CreateRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-TagResource">
+                  waf:TagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateSizeConstraintSet">
+                 </span>
+                 CreateSizeConstraintSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateSizeConstraintSet">
+                  waf:CreateSizeConstraintSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateSqlInjectionMatchSet">
+                 </span>
+                 CreateSqlInjectionMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateSqlInjectionMatchSet">
+                  waf:CreateSqlInjectionMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateWebACL">
+                 </span>
+                 CreateWebACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateWebACL">
+                  waf:CreateWebACL
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-TagResource">
+                  waf:TagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateWebACLMigrationStack">
+                 </span>
+                 CreateWebACLMigrationStack
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateWebACLMigrationStack">
+                  waf:CreateWebACLMigrationStack
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-CreateXssMatchSet">
+                 </span>
+                 CreateXssMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-CreateXssMatchSet">
+                  waf:CreateXssMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteByteMatchSet">
+                 </span>
+                 DeleteByteMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteByteMatchSet">
+                  waf:DeleteByteMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteGeoMatchSet">
+                 </span>
+                 DeleteGeoMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteGeoMatchSet">
+                  waf:DeleteGeoMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteIPSet">
+                 </span>
+                 DeleteIPSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteIPSet">
+                  waf:DeleteIPSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteLoggingConfiguration">
+                 </span>
+                 DeleteLoggingConfiguration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteLoggingConfiguration">
+                  waf:DeleteLoggingConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeletePermissionPolicy">
+                 </span>
+                 DeletePermissionPolicy
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeletePermissionPolicy">
+                  waf:DeletePermissionPolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteRateBasedRule">
+                 </span>
+                 DeleteRateBasedRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteRateBasedRule">
+                  waf:DeleteRateBasedRule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteRegexMatchSet">
+                 </span>
+                 DeleteRegexMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteRegexMatchSet">
+                  waf:DeleteRegexMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteRegexPatternSet">
+                 </span>
+                 DeleteRegexPatternSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteRegexPatternSet">
+                  waf:DeleteRegexPatternSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteRule">
+                 </span>
+                 DeleteRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteRule">
+                  waf:DeleteRule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteRuleGroup">
+                 </span>
+                 DeleteRuleGroup
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteRuleGroup">
+                  waf:DeleteRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteSizeConstraintSet">
+                 </span>
+                 DeleteSizeConstraintSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteSizeConstraintSet">
+                  waf:DeleteSizeConstraintSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteSqlInjectionMatchSet">
+                 </span>
+                 DeleteSqlInjectionMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteSqlInjectionMatchSet">
+                  waf:DeleteSqlInjectionMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteWebACL">
+                 </span>
+                 DeleteWebACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteWebACL">
+                  waf:DeleteWebACL
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-DeleteXssMatchSet">
+                 </span>
+                 DeleteXssMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-DeleteXssMatchSet">
+                  waf:DeleteXssMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetByteMatchSet">
+                 </span>
+                 GetByteMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetByteMatchSet">
+                  waf:GetByteMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetChangeToken">
+                 </span>
+                 GetChangeToken
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetChangeToken">
+                  waf:GetChangeToken
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetChangeTokenStatus">
+                 </span>
+                 GetChangeTokenStatus
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetChangeTokenStatus">
+                  waf:GetChangeTokenStatus
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetGeoMatchSet">
+                 </span>
+                 GetGeoMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetGeoMatchSet">
+                  waf:GetGeoMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetIPSet">
+                 </span>
+                 GetIPSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetIPSet">
+                  waf:GetIPSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetLoggingConfiguration">
+                 </span>
+                 GetLoggingConfiguration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetLoggingConfiguration">
+                  waf:GetLoggingConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetPermissionPolicy">
+                 </span>
+                 GetPermissionPolicy
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetPermissionPolicy">
+                  waf:GetPermissionPolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetRateBasedRule">
+                 </span>
+                 GetRateBasedRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetRateBasedRule">
+                  waf:GetRateBasedRule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetRateBasedRuleManagedKeys">
+                 </span>
+                 GetRateBasedRuleManagedKeys
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetRateBasedRuleManagedKeys">
+                  waf:GetRateBasedRuleManagedKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetRegexMatchSet">
+                 </span>
+                 GetRegexMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetRegexMatchSet">
+                  waf:GetRegexMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetRegexPatternSet">
+                 </span>
+                 GetRegexPatternSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetRegexPatternSet">
+                  waf:GetRegexPatternSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetRule">
+                 </span>
+                 GetRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetRule">
+                  waf:GetRule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetRuleGroup">
+                 </span>
+                 GetRuleGroup
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetRuleGroup">
+                  waf:GetRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetSampledRequests">
+                 </span>
+                 GetSampledRequests
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetSampledRequests">
+                  waf:GetSampledRequests
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetSizeConstraintSet">
+                 </span>
+                 GetSizeConstraintSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetSizeConstraintSet">
+                  waf:GetSizeConstraintSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetSqlInjectionMatchSet">
+                 </span>
+                 GetSqlInjectionMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetSqlInjectionMatchSet">
+                  waf:GetSqlInjectionMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetWebACL">
+                 </span>
+                 GetWebACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetWebACL">
+                  waf:GetWebACL
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-GetXssMatchSet">
+                 </span>
+                 GetXssMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-GetXssMatchSet">
+                  waf:GetXssMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListActivatedRulesInRuleGroup">
+                 </span>
+                 ListActivatedRulesInRuleGroup
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListActivatedRulesInRuleGroup">
+                  waf:ListActivatedRulesInRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListByteMatchSets">
+                 </span>
+                 ListByteMatchSets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListByteMatchSets">
+                  waf:ListByteMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListGeoMatchSets">
+                 </span>
+                 ListGeoMatchSets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListGeoMatchSets">
+                  waf:ListGeoMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListIPSets">
+                 </span>
+                 ListIPSets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListIPSets">
+                  waf:ListIPSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListLoggingConfigurations">
+                 </span>
+                 ListLoggingConfigurations
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListLoggingConfigurations">
+                  waf:ListLoggingConfigurations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListRateBasedRules">
+                 </span>
+                 ListRateBasedRules
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListRateBasedRules">
+                  waf:ListRateBasedRules
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListRegexMatchSets">
+                 </span>
+                 ListRegexMatchSets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListRegexMatchSets">
+                  waf:ListRegexMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListRegexPatternSets">
+                 </span>
+                 ListRegexPatternSets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListRegexPatternSets">
+                  waf:ListRegexPatternSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListRuleGroups">
+                 </span>
+                 ListRuleGroups
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListRuleGroups">
+                  waf:ListRuleGroups
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListRules">
+                 </span>
+                 ListRules
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListRules">
+                  waf:ListRules
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListSizeConstraintSets">
+                 </span>
+                 ListSizeConstraintSets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListSizeConstraintSets">
+                  waf:ListSizeConstraintSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListSqlInjectionMatchSets">
+                 </span>
+                 ListSqlInjectionMatchSets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListSqlInjectionMatchSets">
+                  waf:ListSqlInjectionMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListSubscribedRuleGroups">
+                 </span>
+                 ListSubscribedRuleGroups
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListSubscribedRuleGroups">
+                  waf:ListSubscribedRuleGroups
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListTagsForResource">
+                 </span>
+                 ListTagsForResource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListTagsForResource">
+                  waf:ListTagsForResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListWebACLs">
+                 </span>
+                 ListWebACLs
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListWebACLs">
+                  waf:ListWebACLs
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-ListXssMatchSets">
+                 </span>
+                 ListXssMatchSets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-ListXssMatchSets">
+                  waf:ListXssMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-PutLoggingConfiguration">
+                 </span>
+                 PutLoggingConfiguration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-PutLoggingConfiguration">
+                  waf:PutLoggingConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-PutPermissionPolicy">
+                 </span>
+                 PutPermissionPolicy
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-PutPermissionPolicy">
+                  waf:PutPermissionPolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-TagResource">
+                 </span>
+                 TagResource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-TagResource">
+                  waf:TagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UntagResource">
+                 </span>
+                 UntagResource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UntagResource">
+                  waf:UntagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateByteMatchSet">
+                 </span>
+                 UpdateByteMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateByteMatchSet">
+                  waf:UpdateByteMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateGeoMatchSet">
+                 </span>
+                 UpdateGeoMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateGeoMatchSet">
+                  waf:UpdateGeoMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateIPSet">
+                 </span>
+                 UpdateIPSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateIPSet">
+                  waf:UpdateIPSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateRateBasedRule">
+                 </span>
+                 UpdateRateBasedRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateRateBasedRule">
+                  waf:UpdateRateBasedRule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateRegexMatchSet">
+                 </span>
+                 UpdateRegexMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateRegexMatchSet">
+                  waf:UpdateRegexMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateRegexPatternSet">
+                 </span>
+                 UpdateRegexPatternSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateRegexPatternSet">
+                  waf:UpdateRegexPatternSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateRule">
+                 </span>
+                 UpdateRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateRule">
+                  waf:UpdateRule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateRuleGroup">
+                 </span>
+                 UpdateRuleGroup
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateRuleGroup">
+                  waf:UpdateRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateSizeConstraintSet">
+                 </span>
+                 UpdateSizeConstraintSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateSizeConstraintSet">
+                  waf:UpdateSizeConstraintSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateSqlInjectionMatchSet">
+                 </span>
+                 UpdateSqlInjectionMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateSqlInjectionMatchSet">
+                  waf:UpdateSqlInjectionMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateWebACL">
+                 </span>
+                 UpdateWebACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateWebACL">
+                  waf:UpdateWebACL
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-operation-UpdateXssMatchSet">
+                 </span>
+                 UpdateXssMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-action-UpdateXssMatchSet">
+                  waf:UpdateXssMatchSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_waf-actions-as-permissions">
+            Actions defined by AWS WAF
+           </h2>
+           <p>
+            You can specify the following actions in the
+            <code class="code">
+             Action
+            </code>
+            element of an IAM
+        policy statement. For each action, the table lists the resource types and condition keys
+        supported by that action. Use policies to grant permissions to perform an operation in AWS.
+        When you use an action in a policy, you usually allow or deny access to the API operation or CLI
+        command with the same name. However, in some cases, a single action controls access to more
+        than one operation. Alternatively, some operations require several different actions.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e2">
+              <thead>
+               <tr>
+                <th>
+                 Actions
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Resource types (*required)
+                </th>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateByteMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateByteMatchSet.html">
+                  CreateByteMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a ByteMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-bytematchset">
+                  bytematchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateGeoMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateGeoMatchSet.html">
+                  CreateGeoMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a GeoMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-geomatchset">
+                  geomatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateIPSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateIPSet.html">
+                  CreateIPSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create an IPSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ipset">
+                  ipset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateRateBasedRule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateRateBasedRule.html">
+                  CreateRateBasedRule
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a RateBasedRule for limiting the volume of requests from a single IP address
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ratebasedrule">
+                  ratebasedrule*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateRegexMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateRegexMatchSet.html">
+                  CreateRegexMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a RegexMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-regexmatchset">
+                  regexmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateRegexPatternSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateRegexPatternSet.html">
+                  CreateRegexPatternSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a RegexPatternSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-regexpatternset">
+                  regexpatternset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateRule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateRule.html">
+                  CreateRule
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a Rule for filtering web requests
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rule">
+                  rule*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateRuleGroup">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateRuleGroup.html">
+                  CreateRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a RuleGroup, which is a collection of predefined rules that you can use in a WebACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateSizeConstraintSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateSizeConstraintSet.html">
+                  CreateSizeConstraintSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a SizeConstraintSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-sizeconstraintset">
+                  sizeconstraintset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateSqlInjectionMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateSqlInjectionMatchSet.html">
+                  CreateSqlInjectionMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create an SqlInjectionMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-sqlinjectionmatchset">
+                  sqlinjectionmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateWebACL">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateWebACL.html">
+                  CreateWebACL
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a WebACL, which contains rules for filtering web requests
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateWebACLMigrationStack">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateWebACLMigrationStack.html">
+                  CreateWebACLMigrationStack
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a CloudFormation web ACL template in an S3 bucket for the purposes of migrating the web ACL from AWS WAF Classic to AWS WAF v2
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-CreateXssMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_CreateXssMatchSet.html">
+                  CreateXssMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create an XssMatchSet, which you use to detect requests that contain cross-site scripting attacks
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-xssmatchset">
+                  xssmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteByteMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteByteMatchSet.html">
+                  DeleteByteMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a ByteMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-bytematchset">
+                  bytematchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteGeoMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteGeoMatchSet.html">
+                  DeleteGeoMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a GeoMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-geomatchset">
+                  geomatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteIPSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteIPSet.html">
+                  DeleteIPSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete an IPSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ipset">
+                  ipset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteLoggingConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteLoggingConfiguration.html">
+                  DeleteLoggingConfiguration
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete the LoggingConfiguration from a web ACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeletePermissionPolicy">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeletePermissionPolicy.html">
+                  DeletePermissionPolicy
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete an IAM policy from a rule group
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteRateBasedRule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteRateBasedRule.html">
+                  DeleteRateBasedRule
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a RateBasedRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ratebasedrule">
+                  ratebasedrule*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteRegexMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteRegexMatchSet.html">
+                  DeleteRegexMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a RegexMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-regexmatchset">
+                  regexmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteRegexPatternSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteRegexPatternSet.html">
+                  DeleteRegexPatternSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a RegexPatternSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-regexpatternset">
+                  regexpatternset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteRule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteRule.html">
+                  DeleteRule
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a Rule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rule">
+                  rule*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteRuleGroup">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteRuleGroup.html">
+                  DeleteRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a RuleGroup
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteSizeConstraintSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteSizeConstraintSet.html">
+                  DeleteSizeConstraintSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a SizeConstraintSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-sizeconstraintset">
+                  sizeconstraintset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteSqlInjectionMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteSqlInjectionMatchSet.html">
+                  DeleteSqlInjectionMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete an SqlInjectionMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-sqlinjectionmatchset">
+                  sqlinjectionmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteWebACL">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteWebACL.html">
+                  DeleteWebACL
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a WebACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-DeleteXssMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_DeleteXssMatchSet.html">
+                  DeleteXssMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete an XssMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-xssmatchset">
+                  xssmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetByteMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetByteMatchSet.html">
+                  GetByteMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a ByteMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-bytematchset">
+                  bytematchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetChangeToken">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetChangeToken.html">
+                  GetChangeToken
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve a change token to use in create, update, and delete requests
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetChangeTokenStatus">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetChangeTokenStatus.html">
+                  GetChangeTokenStatus
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve the status of a change token
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetGeoMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetGeoMatchSet.html">
+                  GetGeoMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a GeoMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-geomatchset">
+                  geomatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetIPSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetIPSet.html">
+                  GetIPSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve an IPSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ipset">
+                  ipset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetLoggingConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetLoggingConfiguration.html">
+                  GetLoggingConfiguration
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a LoggingConfiguration for a web ACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetPermissionPolicy">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetPermissionPolicy.html">
+                  GetPermissionPolicy
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve an IAM policy for a rule group
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetRateBasedRule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetRateBasedRule.html">
+                  GetRateBasedRule
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a RateBasedRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ratebasedrule">
+                  ratebasedrule*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetRateBasedRuleManagedKeys">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetRateBasedRuleManagedKeys.html">
+                  GetRateBasedRuleManagedKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve the array of IP addresses that are currently being blocked by a RateBasedRule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ratebasedrule">
+                  ratebasedrule*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetRegexMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetRegexMatchSet.html">
+                  GetRegexMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a RegexMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-regexmatchset">
+                  regexmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetRegexPatternSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetRegexPatternSet.html">
+                  GetRegexPatternSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a RegexPatternSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-regexpatternset">
+                  regexpatternset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetRule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetRule.html">
+                  GetRule
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a Rule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rule">
+                  rule*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetRuleGroup">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetRuleGroup.html">
+                  GetRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a RuleGroup
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetSampledRequests">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetSampledRequests.html">
+                  GetSampledRequests
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve detailed information about a sample set of web requests
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetSizeConstraintSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetSizeConstraintSet.html">
+                  GetSizeConstraintSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a SizeConstraintSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-sizeconstraintset">
+                  sizeconstraintset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetSqlInjectionMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetSqlInjectionMatchSet.html">
+                  GetSqlInjectionMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve an SqlInjectionMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-sqlinjectionmatchset">
+                  sqlinjectionmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetWebACL">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetWebACL.html">
+                  GetWebACL
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a WebACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-GetXssMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GetXssMatchSet.html">
+                  GetXssMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve an XssMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-xssmatchset">
+                  xssmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListActivatedRulesInRuleGroup">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListActivatedRulesInRuleGroup.html">
+                  ListActivatedRulesInRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of ActivatedRule objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListByteMatchSets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListByteMatchSets.html">
+                  ListByteMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of ByteMatchSetSummary objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListGeoMatchSets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListGeoMatchSets.html">
+                  ListGeoMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of GeoMatchSetSummary objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListIPSets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListIPSets.html">
+                  ListIPSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of IPSetSummary objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListLoggingConfigurations">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListLoggingConfigurations.html">
+                  ListLoggingConfigurations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of LoggingConfiguration objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListRateBasedRules">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListRateBasedRules.html">
+                  ListRateBasedRules
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of RuleSummary objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListRegexMatchSets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListRegexMatchSets.html">
+                  ListRegexMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of RegexMatchSetSummary objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListRegexPatternSets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListRegexPatternSets.html">
+                  ListRegexPatternSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of RegexPatternSetSummary objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListRuleGroups">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListRuleGroups.html">
+                  ListRuleGroups
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of RuleGroup objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListRules">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListRules.html">
+                  ListRules
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of RuleSummary objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListSizeConstraintSets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListSizeConstraintSets.html">
+                  ListSizeConstraintSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of SizeConstraintSetSummary objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListSqlInjectionMatchSets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListSqlInjectionMatchSets.html">
+                  ListSqlInjectionMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of SqlInjectionMatchSet objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListSubscribedRuleGroups">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListSubscribedRuleGroups.html">
+                  ListSubscribedRuleGroups
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of RuleGroup objects that you are subscribed to
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="4" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListTagsForResource">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListTagsForResource.html">
+                  ListTagsForResource
+                 </a>
+                </p>
+               </td>
+               <td rowspan="4" tabindex="-1">
+                <p>
+                 Grants permission to retrieve the tags for a resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ratebasedrule">
+                  ratebasedrule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="4" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rule">
+                  rule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListWebACLs">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListWebACLs.html">
+                  ListWebACLs
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of WebACLSummary objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-action-ListXssMatchSets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ListXssMatchSets.html">
+                  ListXssMatchSets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve an array of XssMatchSet objects
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-PutLoggingConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_PutLoggingConfiguration.html">
+                  PutLoggingConfiguration
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to associate a LoggingConfiguration with a specified web ACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-PutPermissionPolicy">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_PutPermissionPolicy.html">
+                  PutPermissionPolicy
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to attach an IAM policy to a rule group, to share the rule group between accounts
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="4" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-TagResource">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_TagResource.html">
+                  TagResource
+                 </a>
+                </p>
+               </td>
+               <td rowspan="4" tabindex="-1">
+                <p>
+                 Grants permission to add a Tag to a resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ratebasedrule">
+                  ratebasedrule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="4" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rule">
+                  rule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="4" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UntagResource">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UntagResource.html">
+                  UntagResource
+                 </a>
+                </p>
+               </td>
+               <td rowspan="4" tabindex="-1">
+                <p>
+                 Grants permission to remove a Tag from a resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ratebasedrule">
+                  ratebasedrule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="4" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rule">
+                  rule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_waf-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateByteMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateByteMatchSet.html">
+                  UpdateByteMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete ByteMatchTuple objects in a ByteMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-bytematchset">
+                  bytematchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateGeoMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateGeoMatchSet.html">
+                  UpdateGeoMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete GeoMatchConstraint objects in a GeoMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-geomatchset">
+                  geomatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateIPSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateIPSet.html">
+                  UpdateIPSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete IPSetDescriptor objects in an IPSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ipset">
+                  ipset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateRateBasedRule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateRateBasedRule.html">
+                  UpdateRateBasedRule
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to modify a rate based rule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-ratebasedrule">
+                  ratebasedrule*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateRegexMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateRegexMatchSet.html">
+                  UpdateRegexMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete RegexMatchTuple objects in a RegexMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-regexmatchset">
+                  regexmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateRegexPatternSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateRegexPatternSet.html">
+                  UpdateRegexPatternSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete RegexPatternStrings in a RegexPatternSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-regexpatternset">
+                  regexpatternset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateRule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateRule.html">
+                  UpdateRule
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to modify a Rule
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rule">
+                  rule*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateRuleGroup">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateRuleGroup.html">
+                  UpdateRuleGroup
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete ActivatedRule objects in a RuleGroup
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-rulegroup">
+                  rulegroup*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateSizeConstraintSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateSizeConstraintSet.html">
+                  UpdateSizeConstraintSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete SizeConstraint objects in a SizeConstraintSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-sizeconstraintset">
+                  sizeconstraintset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateSqlInjectionMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateSqlInjectionMatchSet.html">
+                  UpdateSqlInjectionMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete SqlInjectionMatchTuple objects in an SqlInjectionMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-sqlinjectionmatchset">
+                  sqlinjectionmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateWebACL">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateWebACL.html">
+                  UpdateWebACL
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete ActivatedRule objects in a WebACL
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-webacl">
+                  webacl*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Permissions management, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_waf-action-UpdateXssMatchSet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_UpdateXssMatchSet.html">
+                  UpdateXssMatchSet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to insert or delete XssMatchTuple objects in an XssMatchSet
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-resource-xssmatchset">
+                  xssmatchset*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_waf-resources-for-iam-policies">
+            Resource types defined by AWS WAF
+           </h2>
+           <p>
+            The following resource types are defined by this service and can be used in the
+            <code class="code">
+             Resource
+            </code>
+            element of IAM permission policy statements.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e3">
+              <thead>
+               <tr>
+                <th>
+                 Resource types
+                </th>
+                <th>
+                 ARN
+                </th>
+                <th>
+                 Condition keys
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-bytematchset">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_ByteMatchSet.html">
+                  bytematchset
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:bytematchset/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-geomatchset">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_GeoMatchSet.html">
+                  geomatchset
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:geomatchset/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-ipset">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_IPSet.html">
+                  ipset
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:ipset/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-ratebasedrule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_RateBasedRule.html">
+                  ratebasedrule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:ratebasedrule/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-regexmatchset">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_RegexMatchSet.html">
+                  regexmatchset
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:regexmatch/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-regexpatternset">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_RegexPatternSet.html">
+                  regexpatternset
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:regexpatternset/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-rule">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_Rule.html">
+                  rule
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:rule/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-rulegroup">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_RuleGroup.html">
+                  rulegroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:rulegroup/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-sizeconstraintset">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_SizeConstraintSet.html">
+                  sizeconstraintset
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:sizeconstraintset/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-sqlinjectionmatchset">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_SqlInjectionMatchSet.html">
+                  sqlinjectionmatchset
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:sqlinjectionset/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-webacl">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_WebACL.html">
+                  webacl
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:webacl/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_waf-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-resource-xssmatchset">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/waf/latest/APIReference/API_waf_XssMatchSet.html">
+                  xssmatchset
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:waf::${Account}:xssmatchset/${Id}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_waf-policy-keys">
+            Condition keys for AWS WAF
+           </h2>
+           <p>
+            AWS WAF defines the following condition keys that can be used in the
+            <code class="code">
+             Condition
+            </code>
+            element of an IAM policy.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e4">
+              <thead>
+               <tr>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Type
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-aws_RequestTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-requesttag">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters actions based on the allowed set of values for each of the tags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-aws_ResourceTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-resourcetag">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters actions based on tag-value associated with the resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_waf-aws_TagKeys">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-tagkeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters actions based on the presence of mandatory tags in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <awsdocs-copyright class="copyright-print">
+           </awsdocs-copyright>
+           <awsdocs-thumb-feedback right-edge="{{$ctrl.thumbFeedbackRightEdge}}">
+           </awsdocs-thumb-feedback>
+          </div>
+          <noscript>
+           <div>
+            <div>
+             <div>
+              <div id="js_error_message">
+               <p>
+                <img alt="Warning" src="https://d1ge0kk1l5kms0.cloudfront.net/images/G/01/webservices/console/warning.png"/>
+                <strong>
+                 Javascript is disabled or is unavailable in your browser.
+                </strong>
+               </p>
+               <p>
+                To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions.
+               </p>
+              </div>
+             </div>
+            </div>
+           </div>
+          </noscript>
+          <div class="awsui-util-font-size-0" id="main-col-footer">
+           <div id="doc-conventions">
+            <a href="/general/latest/gr/docconventions.html" target="_top">
+             Document Conventions
+            </a>
+           </div>
+           <div class="prev-next">
+            <div accesskey="p" class="prev-link" href="./list_verified-access.html" id="previous">
+             AWS Verified Access (verified-access)
+            </div>
+            <div accesskey="n" class="next-link" href="./list_waf-regional.html" id="next">
+             AWS WAF Regional (waf-regional)
+            </div>
+           </div>
+          </div>
+          <awsdocs-page-utilities>
+          </awsdocs-page-utilities>
+         </div>
+         <div id="quick-feedback-yes" style="display: none;">
+          <div class="title">
+           Did this page help you? - Yes
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know we're doing a good job!
+           </p>
+           <p>
+            If you've got a moment, please tell us what we did right so we can do more of it.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_waf.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+         <div id="quick-feedback-no" style="display: none;">
+          <div class="title">
+           Did this page help you? - No
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know this page needs work. We're sorry we let you down.
+           </p>
+           <p>
+            If you've got a moment, please tell us how we can make the documentation better.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_waf.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+        </div>
+       </body>
+      </div>
+     </awsdocs-view>
+     <div class="page-loading-indicator" id="page-loading-indicator">
+      <awsui-spinner size="large">
+      </awsui-spinner>
+     </div>
+    </div>
+    <div dom-region="tools" id="tools-panel">
+     <awsdocs-tools-panel id="awsdocs-tools-panel">
+     </awsdocs-tools-panel>
+    </div>
+   </awsui-app-layout>
+   <awsdocs-cookie-banner class="doc-cookie-banner">
+   </awsdocs-cookie-banner>
+  </div>
+ </body>
+</html>

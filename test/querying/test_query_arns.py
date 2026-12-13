@@ -74,7 +74,7 @@ class QueryArnsTestCase(unittest.TestCase):
                 "arn:${Partition}:batch:${Region}:${Account}:job-definition/${JobDefinitionName}:${Revision}",
             ],
         )
-        self.assertEqual(
+        self.assertCountEqual(
             get_matching_raw_arns("arn:aws:states:region:account-id:stateMachine:stateMachineName"),
             [
                 "arn:${Partition}:states:${Region}:${Account}:stateMachine:${StateMachineName}",

@@ -1,0 +1,3723 @@
+<!DOCTYPE html>
+<html lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <title>
+   Actions, resources, and condition keys for AWS Certificate Manager - Service Authorization Reference
+  </title>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="/assets" name="assets_root"/>
+  <meta content="list_acm" name="target_state"/>
+  <meta content="list_acm" name="default_state"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="shortcut icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_acm.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_acm.md" rel="alternate" title="Markdown version" type="text/markdown"/>
+  <meta content="Lists all of the available service-specific operations, resources, actions, and condition keys that can be used in IAM policies to control access to AWS Certificate Manager." name="description"/>
+  <meta content="IAD" name="deployment_region"/>
+  <meta content="Service Authorization Reference" name="product"/>
+  <meta content="Service Authorization Reference" name="guide"/>
+  <meta content="Provides a list of the actions, resources, and condition keys supported by each AWS service that can be used in an IAM policy." name="abstract"/>
+  <meta content="en_us" name="guide-locale"/>
+  <meta content="toc-contents.json" name="tocs"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_acm.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_acm.html" hreflang="id-id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_acm.html" hreflang="id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_acm.html" hreflang="de-de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_acm.html" hreflang="de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_acm.html" hreflang="en-us" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_acm.html" hreflang="en" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_acm.html" hreflang="es-es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_acm.html" hreflang="es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_acm.html" hreflang="fr-fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_acm.html" hreflang="fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_acm.html" hreflang="it-it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_acm.html" hreflang="it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_acm.html" hreflang="ja-jp" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_acm.html" hreflang="ja" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_acm.html" hreflang="ko-kr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_acm.html" hreflang="ko" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_acm.html" hreflang="pt-br" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_acm.html" hreflang="pt" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_cn/service-authorization/latest/reference/list_acm.html" hreflang="zh-cn" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_tw/service-authorization/latest/reference/list_acm.html" hreflang="zh-tw" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_acm.html" hreflang="x-default" rel="alternate"/>
+  <meta content="Service Authorization Docs" name="feedback-item"/>
+  <meta content="Service Authorization Reference" name="this_doc_product"/>
+  <meta content="Service Authorization Reference" name="this_doc_guide"/>
+  <head xmlns="http://www.w3.org/1999/xhtml">
+   <script defer="" src="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.js">
+   </script>
+   <link href="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.css" rel="stylesheet"/>
+  </head>
+  <script data-config="{'appEntity':'aws-documentation','region':'us-east-1','service':'iam'}" defer="" id="awsc-panorama-bundle" src="https://prod.pa.cdn.uis.awsstatic.com/panorama-nav-init.js" type="text/javascript">
+  </script>
+  <meta id="panorama-serviceSubSection" value="Service Authorization Reference"/>
+  <meta id="panorama-serviceConsolePage" value="Actions, resources, and condition keys for AWS Certificate Manager"/>
+ </head>
+ <body class="awsdocs awsui">
+  <div class="awsdocs-container">
+   <p>
+    <a href="list_acm.md">
+     View a markdown version of this page
+    </a>
+   </p>
+   <awsdocs-header>
+   </awsdocs-header>
+   <awsui-app-layout class="awsui-util-no-gutters" header-selector="awsdocs-header" id="app-layout" navigation-change="$ctrl.onNavChange($event)" navigation-hide="false" navigation-open="$ctrl.navOpen" navigation-width="$ctrl.navWidth" ng-controller="ContentController as $ctrl" tools-change="$ctrl.onToolsChange($event)" tools-hide="$ctrl.hideTools" tools-open="$ctrl.toolsOpen" tools-width="$ctrl.toolsWidth">
+    <div dom-region="navigation" id="guide-toc">
+     <awsdocs-toc>
+     </awsdocs-toc>
+    </div>
+    <div dom-region="content" id="main-column" tabindex="-1">
+     <awsdocs-view class="awsdocs-view">
+      <div id="awsdocs-content">
+       <head>
+        <title>
+         Actions, resources, and condition keys for AWS Certificate Manager - Service Authorization Reference
+        </title>
+        <meta content="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_acm" name="pdf"/>
+        <meta content="https://repost.aws/tags/TAO7Z4bI5hQVWMiYFs34QhIA" name="forums"/>
+        <meta content="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service%20Authorization%20Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_acm.html" name="feedback"/>
+        <meta content="feedbackyes.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_acm.html" name="feedback-yes"/>
+        <meta content="feedbackno.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_acm.html" name="feedback-no"/>
+        <script type="application/ld+json">
+         {
+    "@context" : "https://schema.org",
+    "@type" : "BreadcrumbList",
+    "itemListElement" : [
+      {
+        "@type" : "ListItem",
+        "position" : 1,
+        "name" : "AWS",
+        "item" : "https://aws.amazon.com"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 2,
+        "name" : "Identity and Access Management",
+        "item" : "https://docs.aws.amazon.com/iam/index.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 3,
+        "name" : "Service Authorization Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 4,
+        "name" : "Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 5,
+        "name" : "Actions, resources, and condition keys for AWS services",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 6,
+        "name" : "Actions, resources, and condition keys for AWS Certificate Manager",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      }
+    ]
+}
+        </script>
+       </head>
+       <body>
+        <div id="main">
+         <div style="display: none">
+          <a href="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_acm" rel="noopener noreferrer" target="_blank" title="Open PDF">
+          </a>
+         </div>
+         <div class="breadcrumb" id="breadcrumbs">
+          <a href="/index.html">
+           Documentation
+          </a>
+          <a href="/iam/index.html">
+           Identity and Access Management
+          </a>
+          <a href="reference.html">
+           Service Authorization Reference
+          </a>
+         </div>
+         <div id="page-toc-src">
+          <a href="#list_acm-operations">
+           Operations
+          </a>
+          <a href="#list_acm-actions-as-permissions">
+           Actions
+          </a>
+          <a href="#list_acm-resources-for-iam-policies">
+           Resource types
+          </a>
+          <a href="#list_acm-policy-keys">
+           Condition keys
+          </a>
+         </div>
+         <div class="awsui-util-container" id="main-content">
+          <div id="main-col-body">
+           <awsdocs-language-banner data-service="$ctrl.pageService">
+           </awsdocs-language-banner>
+           <h1 class="topictitle" id="list_acm">
+            Actions, resources, and condition keys for AWS Certificate Manager
+           </h1>
+           <div class="awsdocs-page-header-container">
+            <awsdocs-page-header>
+            </awsdocs-page-header>
+            <awsdocs-filter-selector id="awsdocs-filter-selector">
+            </awsdocs-filter-selector>
+           </div>
+           <p>
+            AWS Certificate Manager (service prefix:
+            <code class="code">
+             acm
+            </code>
+            ) provides the following
+    service-specific operations, resources, actions, and condition keys for use in IAM permission
+    policies.
+           </p>
+           <p>
+            References:
+           </p>
+           <div class="itemizedlist">
+            <ul class="itemizedlist">
+             <li class="listitem">
+              <p>
+               Learn how to
+               <a href="https://docs.aws.amazon.com/acm/latest/userguide/">
+                configure this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View a list of the
+               <a href="https://docs.aws.amazon.com/acm/latest/APIReference/">
+                API operations available for
+            this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               Learn how to secure this service and its resources by
+               <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                using IAM
+               </a>
+               permission policies.
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View the
+               <a href="https://servicereference.us-east-1.amazonaws.com/v1/acm/acm.json" rel="noopener noreferrer" target="_blank">
+                <span>
+                 programmatic service authorization
+            reference
+                </span>
+                <awsui-icon class="awsdocs-link-icon" name="external">
+                </awsui-icon>
+               </a>
+               for this service.
+              </p>
+             </li>
+            </ul>
+           </div>
+           <div class="highlights" id="inline-topiclist">
+            <h2 class="awsdocs-topiclist-title">
+             Topics
+            </h2>
+            <ul>
+             <li>
+              <p>
+               <a href="#list_acm-operations">
+                API operations defined by AWS Certificate Manager
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_acm-actions-as-permissions">
+                Actions defined by AWS Certificate Manager
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_acm-resources-for-iam-policies">
+                Resource types defined by AWS Certificate Manager
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_acm-policy-keys">
+                Condition keys for AWS Certificate Manager
+               </a>
+              </p>
+             </li>
+            </ul>
+           </div>
+           <h2 id="list_acm-operations">
+            API operations defined by AWS Certificate Manager
+           </h2>
+           <p>
+            The following table maps API operations to the IAM actions they authorize. Only condition keys that have static values for the given API and action are listed; for the full set of condition keys supported by each action, see the
+            <a href="#list_acm-actions-as-permissions">
+             Actions table
+            </a>
+            .
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e1">
+              <thead>
+               <tr>
+                <th>
+                 Operation
+                </th>
+                <th>
+                 IAM action
+                </th>
+                <th>
+                 Condition key
+                </th>
+                <th>
+                 Possible value(s)
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-AddTagsToCertificate">
+                 </span>
+                 AddTagsToCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-AddTagsToCertificate">
+                  acm:AddTagsToCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-DeleteCertificate">
+                 </span>
+                 DeleteCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-DeleteCertificate">
+                  acm:DeleteCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-DescribeCertificate">
+                 </span>
+                 DescribeCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-DescribeCertificate">
+                  acm:DescribeCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-ExportCertificate">
+                 </span>
+                 ExportCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-ExportCertificate">
+                  acm:ExportCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-GetAccountConfiguration">
+                 </span>
+                 GetAccountConfiguration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-GetAccountConfiguration">
+                  acm:GetAccountConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-GetCertificate">
+                 </span>
+                 GetCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-GetCertificate">
+                  acm:GetCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-ImportCertificate">
+                 </span>
+                 ImportCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-AddTagsToCertificate">
+                  acm:AddTagsToCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-ImportCertificate">
+                  acm:ImportCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-ListCertificateDomainValidations">
+                 </span>
+                 ListCertificateDomainValidations
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-ListCertificateDomainValidations">
+                  acm:ListCertificateDomainValidations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-ListCertificates">
+                 </span>
+                 ListCertificates
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-ListCertificates">
+                  acm:ListCertificates
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-ListTagsForCertificate">
+                 </span>
+                 ListTagsForCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-ListTagsForCertificate">
+                  acm:ListTagsForCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-ListTagsForResource">
+                 </span>
+                 ListTagsForResource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-ListTagsForResource">
+                  acm:ListTagsForResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-PutAccountConfiguration">
+                 </span>
+                 PutAccountConfiguration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-PutAccountConfiguration">
+                  acm:PutAccountConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-RemoveTagsFromCertificate">
+                 </span>
+                 RemoveTagsFromCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-RemoveTagsFromCertificate">
+                  acm:RemoveTagsFromCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-RenewCertificate">
+                 </span>
+                 RenewCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-RenewCertificate">
+                  acm:RenewCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-RequestCertificate">
+                 </span>
+                 RequestCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-AddTagsToCertificate">
+                  acm:AddTagsToCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-RequestCertificate">
+                  acm:RequestCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-ResendValidationEmail">
+                 </span>
+                 ResendValidationEmail
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-ResendValidationEmail">
+                  acm:ResendValidationEmail
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-RevokeCertificate">
+                 </span>
+                 RevokeCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-RevokeCertificate">
+                  acm:RevokeCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-SearchCertificates">
+                 </span>
+                 SearchCertificates
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-SearchCertificates">
+                  acm:SearchCertificates
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-TagResource">
+                 </span>
+                 TagResource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-TagResource">
+                  acm:TagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-UntagResource">
+                 </span>
+                 UntagResource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-UntagResource">
+                  acm:UntagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-operation-UpdateCertificateOptions">
+                 </span>
+                 UpdateCertificateOptions
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-action-UpdateCertificateOptions">
+                  acm:UpdateCertificateOptions
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_acm-actions-as-permissions">
+            Actions defined by AWS Certificate Manager
+           </h2>
+           <p>
+            You can specify the following actions in the
+            <code class="code">
+             Action
+            </code>
+            element of an IAM
+        policy statement. For each action, the table lists the resource types and condition keys
+        supported by that action. Use policies to grant permissions to perform an operation in AWS.
+        When you use an action in a policy, you usually allow or deny access to the API operation or CLI
+        command with the same name. However, in some cases, a single action controls access to more
+        than one operation. Alternatively, some operations require several different actions.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e2">
+              <thead>
+               <tr>
+                <th>
+                 Actions
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Resource types (*required)
+                </th>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-AddTagsToCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_AddTagsToCertificate.html">
+                  AddTagsToCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to add one or more tags to a certificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_CertificateKeyPairOrigin">
+                  acm:CertificateKeyPairOrigin
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-CreateAcmeDomainValidation">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_CreateAcmeDomainValidation.html">
+                  CreateAcmeDomainValidation
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create an ACME domain validation
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-CreateAcmeEndpoint">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_CreateAcmeEndpoint.html">
+                  CreateAcmeEndpoint
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to create an ACME endpoint
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-CreateAcmeExternalAccountBinding">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_CreateAcmeExternalAccountBinding.html">
+                  CreateAcmeExternalAccountBinding
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create an ACME external account binding
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-CreateTimeStamp">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_CreateTimeStamp.html">
+                  CreateTimeStamp
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to create an RFC 3161 timestamp token over a submitted message digest
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DeleteAcmeDomainValidation">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DeleteAcmeDomainValidation.html">
+                  DeleteAcmeDomainValidation
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete an ACME domain validation
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-domain-validation">
+                  acme-domain-validation*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DeleteAcmeEndpoint">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DeleteAcmeEndpoint.html">
+                  DeleteAcmeEndpoint
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete an ACME endpoint
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DeleteAcmeExternalAccountBinding">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DeleteAcmeExternalAccountBinding.html">
+                  DeleteAcmeExternalAccountBinding
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete an ACME external account binding
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-external-account-binding">
+                  acme-external-account-binding*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DeleteCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DeleteCertificate.html">
+                  DeleteCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a certificate and its associated private key
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_CertificateKeyPairOrigin">
+                  acm:CertificateKeyPairOrigin
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DeleteMemberCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DeleteMemberCertificate.html">
+                  DeleteMemberCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to delete a certificate in a member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_MemberAccountId">
+                  acm:MemberAccountId
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberRegion">
+                  acm:MemberRegion
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberResourceArn">
+                  acm:MemberResourceArn
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DeleteMemberCertificateAuthority">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DeleteMemberCertificateAuthority.html">
+                  DeleteMemberCertificateAuthority
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to delete a certificate authority in a member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_MemberAccountId">
+                  acm:MemberAccountId
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberRegion">
+                  acm:MemberRegion
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberResourceArn">
+                  acm:MemberResourceArn
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DescribeAcmeAccount">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DescribeAcmeAccount.html">
+                  DescribeAcmeAccount
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve details of an ACME account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DescribeAcmeDomainValidation">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DescribeAcmeDomainValidation.html">
+                  DescribeAcmeDomainValidation
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve details of an ACME domain validation
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-domain-validation">
+                  acme-domain-validation*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DescribeAcmeEndpoint">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DescribeAcmeEndpoint.html">
+                  DescribeAcmeEndpoint
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve details of an ACME endpoint
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DescribeAcmeExternalAccountBinding">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DescribeAcmeExternalAccountBinding.html">
+                  DescribeAcmeExternalAccountBinding
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve details of an ACME external account binding
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-external-account-binding">
+                  acme-external-account-binding*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-DescribeCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_DescribeCertificate.html">
+                  DescribeCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retreive a certificates and its metadata
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ExportCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ExportCertificate.html">
+                  ExportCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to export an exportable certificate for use anywhere
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_DomainNames">
+                  acm:DomainNames
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-GetAccountConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_GetAccountConfiguration.html">
+                  GetAccountConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve account level configuration from AWS Certificate Manager
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-GetAcmeExternalAccountBindingCredentials">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_GetAcmeExternalAccountBindingCredentials.html">
+                  GetAcmeExternalAccountBindingCredentials
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve credentials for an ACME external account binding
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-external-account-binding">
+                  acme-external-account-binding*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-GetCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_GetCertificate.html">
+                  GetCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to retrieve a certificate and certificate chain for a certificate ARN
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-GetInventoryConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_GetInventoryConfiguration.html">
+                  GetInventoryConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve the certificate inventory configuration for the organization
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-GetInventoryInsights">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_GetInventoryInsights.html">
+                  GetInventoryInsights
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve certificate inventory insights for the organization
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ImportCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ImportCertificate.html">
+                  ImportCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to import a 3rd party certificate into AWS Certificate Manager (ACM)
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListAcmeAccounts">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListAcmeAccounts.html">
+                  ListAcmeAccounts
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to list ACME accounts
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListAcmeDomainValidations">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListAcmeDomainValidations.html">
+                  ListAcmeDomainValidations
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to list ACME domain validations
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListAcmeEndpoints">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListAcmeEndpoints.html">
+                  ListAcmeEndpoints
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to list ACME endpoints
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListAcmeExternalAccountBindings">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListAcmeExternalAccountBindings.html">
+                  ListAcmeExternalAccountBindings
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to list ACME external account bindings
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListCertificateDomainValidations">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListCertificateDomainValidations.html">
+                  ListCertificateDomainValidations
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to list domain validation methods for a certificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListCertificates">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListCertificates.html">
+                  ListCertificates
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve a list of certificates for specific certificate parameters
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListInventoryFindings">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListInventoryFindings.html">
+                  ListInventoryFindings
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve certificate inventory health findings for the organization
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListInventoryRelatedResources">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListInventoryRelatedResources.html">
+                  ListInventoryRelatedResources
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to list related resources for a certificate in the organization inventory
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListInventoryUsages">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListInventoryUsages.html">
+                  ListInventoryUsages
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to list certificate usages in the organization inventory
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListTagsForCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListTagsForCertificate.html">
+                  ListTagsForCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to lists the tags that have been associated with a certificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ListTagsForResource">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ListTagsForResource.html">
+                  ListTagsForResource
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Grants permission to list tags for a resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-domain-validation">
+                  acme-domain-validation
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-external-account-binding">
+                  acme-external-account-binding
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-PutAccountConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_PutAccountConfiguration.html">
+                  PutAccountConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to update account level configuration in AWS Certificate Manager
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-PutInventoryConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_PutInventoryConfiguration.html">
+                  PutInventoryConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to update the certificate inventory configuration for the organization
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RemoveTagsFromCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RemoveTagsFromCertificate.html">
+                  RemoveTagsFromCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to remove one or more tags from a certificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RenewCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RenewCertificate.html">
+                  RenewCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to renew an eligible private certificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RenewMemberCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RenewMemberCertificate.html">
+                  RenewMemberCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to renew a certificate in a member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_MemberAccountId">
+                  acm:MemberAccountId
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberRegion">
+                  acm:MemberRegion
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberResourceArn">
+                  acm:MemberResourceArn
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RequestCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RequestCertificate.html">
+                  RequestCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to requests a public or private certificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_CertificateAuthority">
+                  acm:CertificateAuthority
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_CertificateKeyPairOrigin">
+                  acm:CertificateKeyPairOrigin
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_CertificateTransparencyLogging">
+                  acm:CertificateTransparencyLogging
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_DomainNames">
+                  acm:DomainNames
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_Export">
+                  acm:Export
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_KeyAlgorithm">
+                  acm:KeyAlgorithm
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_ValidationMethod">
+                  acm:ValidationMethod
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-ResendValidationEmail">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_ResendValidationEmail.html">
+                  ResendValidationEmail
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to resend an email to request domain ownership validation
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RestoreMemberCertificateAuthority">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RestoreMemberCertificateAuthority.html">
+                  RestoreMemberCertificateAuthority
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to restore a certificate authority in a member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_MemberAccountId">
+                  acm:MemberAccountId
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberRegion">
+                  acm:MemberRegion
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberResourceArn">
+                  acm:MemberResourceArn
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RevokeAcmeAccount">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RevokeAcmeAccount.html">
+                  RevokeAcmeAccount
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to revoke an ACME account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RevokeAcmeExternalAccountBinding">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RevokeAcmeExternalAccountBinding.html">
+                  RevokeAcmeExternalAccountBinding
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to revoke an ACME external account binding
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-external-account-binding">
+                  acme-external-account-binding*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RevokeCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RevokeCertificate.html">
+                  RevokeCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to revoke an exportable certificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_CertificateKeyPairOrigin">
+                  acm:CertificateKeyPairOrigin
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_DomainNames">
+                  acm:DomainNames
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RevokeMemberCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RevokeMemberCertificate.html">
+                  RevokeMemberCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to revoke a certificate in a member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_MemberAccountId">
+                  acm:MemberAccountId
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberRegion">
+                  acm:MemberRegion
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberResourceArn">
+                  acm:MemberResourceArn
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-RevokeMemberIssuedCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_RevokeMemberIssuedCertificate.html">
+                  RevokeMemberIssuedCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to revoke a certificate issued by a certificate authority in a member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_MemberAccountId">
+                  acm:MemberAccountId
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberRegion">
+                  acm:MemberRegion
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberResourceArn">
+                  acm:MemberResourceArn
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-SearchCertificates">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_SearchCertificates.html">
+                  SearchCertificates
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to retrieve a list of certificates matching search criteria
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-SearchInventory">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_SearchInventory.html">
+                  SearchInventory
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to search certificate inventory across the organization
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-TagResource">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_TagResource.html">
+                  TagResource
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Grants permission to add tags to a resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-domain-validation">
+                  acme-domain-validation
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-external-account-binding">
+                  acme-external-account-binding
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-UntagResource">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_UntagResource.html">
+                  UntagResource
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Grants permission to remove tags from a resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-domain-validation">
+                  acme-domain-validation
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-external-account-binding">
+                  acme-external-account-binding
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-UpdateAcmeDomainValidation">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_UpdateAcmeDomainValidation.html">
+                  UpdateAcmeDomainValidation
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to update an ACME domain validation
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-domain-validation">
+                  acme-domain-validation*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-UpdateAcmeEndpoint">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_UpdateAcmeEndpoint.html">
+                  UpdateAcmeEndpoint
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to update an ACME endpoint
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-acme-endpoint">
+                  acme-endpoint*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-UpdateCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_UpdateCertificate.html">
+                  UpdateCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to update a certificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_CertificateKeyPairOrigin">
+                  acm:CertificateKeyPairOrigin
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_acm-action-UpdateCertificateOptions">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_UpdateCertificateOptions.html">
+                  UpdateCertificateOptions
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to update a certificate configuration. Use this to specify whether to opt in to or out of certificate transparency logging or to update the certificate domain validation method
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-resource-certificate">
+                  certificate*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_ValidationMethod">
+                  acm:ValidationMethod
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-UpdateMemberCertificateAuthority">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_UpdateMemberCertificateAuthority.html">
+                  UpdateMemberCertificateAuthority
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to update a certificate authority in a member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_MemberAccountId">
+                  acm:MemberAccountId
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberRegion">
+                  acm:MemberRegion
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberResourceArn">
+                  acm:MemberResourceArn
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-action-UpdateMemberCertificateOptions">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/APIReference/API_UpdateMemberCertificateOptions.html">
+                  UpdateMemberCertificateOptions
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to update certificate options in a member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-acm_MemberAccountId">
+                  acm:MemberAccountId
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberRegion">
+                  acm:MemberRegion
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_acm-acm_MemberResourceArn">
+                  acm:MemberResourceArn
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_acm-resources-for-iam-policies">
+            Resource types defined by AWS Certificate Manager
+           </h2>
+           <p>
+            The following resource types are defined by this service and can be used in the
+            <code class="code">
+             Resource
+            </code>
+            element of IAM permission policy statements.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e3">
+              <thead>
+               <tr>
+                <th>
+                 Resource types
+                </th>
+                <th>
+                 ARN
+                </th>
+                <th>
+                 Condition keys
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-resource-acme-domain-validation">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/acm-acme-domain-validation.html">
+                  acme-domain-validation
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:acm:${Region}:${Account}:acme-endpoint/${AcmeEndpointId}/acme-domain-validation/${AcmeDomainValidationId}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-resource-acme-endpoint">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/acm-acme-endpoints.html">
+                  acme-endpoint
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:acm:${Region}:${Account}:acme-endpoint/${AcmeEndpointId}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-resource-acme-external-account-binding">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/acm-acme-eab.html">
+                  acme-external-account-binding
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:acm:${Region}:${Account}:acme-endpoint/${AcmeEndpointId}/acme-external-account-binding/${ExternalAccountBindingId}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-resource-certificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/acm-concepts.html#concept-acm-cert">
+                  certificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:acm:${Region}:${Account}:certificate/${CertificateId}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_acm-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_acm-policy-keys">
+            Condition keys for AWS Certificate Manager
+           </h2>
+           <p>
+            AWS Certificate Manager defines the following condition keys that can be used in the
+            <code class="code">
+             Condition
+            </code>
+            element of an IAM policy.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e4">
+              <thead>
+               <tr>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Type
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_CertificateAuthority">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:CertificateAuthority
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by certificateAuthority in the request. Can be used to restrict which Certificate Authorites certificates can be issued from
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_CertificateKeyPairOrigin">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:CertificateKeyPairOrigin
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by certificateKeyPairOrigin in the request. Can be used to restrict which certificate provisioning paths are permitted
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_CertificateTransparencyLogging">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:CertificateTransparencyLogging
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by certificateTransparencyLogging option in the request. Default 'ENABLED' if no key is present in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_DomainNames">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:DomainNames
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by domainNames in the request. This key can be used to restrict which domains can be in certificate requests
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_Export">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:Export
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the export option in the request. Can be used to restrict creation of certificates that can be exported
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_KeyAlgorithm">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:KeyAlgorithm
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by keyAlgorithm in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_MemberAccountId">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:MemberAccountId
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the account ID of the member account that owns the resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_MemberRegion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:MemberRegion
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the AWS Region of the resource in the member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_MemberResourceArn">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:MemberResourceArn
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the ARN of the resource in the member account
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ARN
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-acm_ValidationMethod">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/acm/latest/userguide/security-iam.html">
+                  acm:ValidationMethod
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by validationMethod in the request. Default 'EMAIL' if no key is present in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-aws_RequestTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-requesttag">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the presence of tag key-value pairs in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-aws_ResourceTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-resourcetag">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by tag key-value pairs attached to the resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_acm-aws_TagKeys">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-tagkeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the presence of tag keys in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <awsdocs-copyright class="copyright-print">
+           </awsdocs-copyright>
+           <awsdocs-thumb-feedback right-edge="{{$ctrl.thumbFeedbackRightEdge}}">
+           </awsdocs-thumb-feedback>
+          </div>
+          <noscript>
+           <div>
+            <div>
+             <div>
+              <div id="js_error_message">
+               <p>
+                <img alt="Warning" src="https://d1ge0kk1l5kms0.cloudfront.net/images/G/01/webservices/console/warning.png"/>
+                <strong>
+                 Javascript is disabled or is unavailable in your browser.
+                </strong>
+               </p>
+               <p>
+                To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions.
+               </p>
+              </div>
+             </div>
+            </div>
+           </div>
+          </noscript>
+          <div class="awsui-util-font-size-0" id="main-col-footer">
+           <div id="doc-conventions">
+            <a href="/general/latest/gr/docconventions.html" target="_top">
+             Document Conventions
+            </a>
+           </div>
+           <div class="prev-next">
+            <div accesskey="p" class="prev-link" href="./list_bugbust.html" id="previous">
+             AWS BugBust (bugbust)
+            </div>
+            <div accesskey="n" class="next-link" href="./list_chatbot.html" id="next">
+             AWS Chatbot (chatbot)
+            </div>
+           </div>
+          </div>
+          <awsdocs-page-utilities>
+          </awsdocs-page-utilities>
+         </div>
+         <div id="quick-feedback-yes" style="display: none;">
+          <div class="title">
+           Did this page help you? - Yes
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know we're doing a good job!
+           </p>
+           <p>
+            If you've got a moment, please tell us what we did right so we can do more of it.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_acm.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+         <div id="quick-feedback-no" style="display: none;">
+          <div class="title">
+           Did this page help you? - No
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know this page needs work. We're sorry we let you down.
+           </p>
+           <p>
+            If you've got a moment, please tell us how we can make the documentation better.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_acm.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+        </div>
+       </body>
+      </div>
+     </awsdocs-view>
+     <div class="page-loading-indicator" id="page-loading-indicator">
+      <awsui-spinner size="large">
+      </awsui-spinner>
+     </div>
+    </div>
+    <div dom-region="tools" id="tools-panel">
+     <awsdocs-tools-panel id="awsdocs-tools-panel">
+     </awsdocs-tools-panel>
+    </div>
+   </awsui-app-layout>
+   <awsdocs-cookie-banner class="doc-cookie-banner">
+   </awsdocs-cookie-banner>
+  </div>
+ </body>
+</html>

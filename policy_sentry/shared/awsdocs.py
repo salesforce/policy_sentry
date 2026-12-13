@@ -240,7 +240,7 @@ def create_database(destination_directory: str | Path, access_level_overrides_fi
                     row_number += 1
                     continue
 
-                if len(cells) != 6:
+                if len(cells) != 5:
                     # Sometimes the privilege contains Scenarios, and I don't know how to handle this
                     # raise Exception("Unexpected format in {}: {}".format(prefix, row))
                     break
@@ -265,7 +265,12 @@ def create_database(destination_directory: str | Path, access_level_overrides_fi
                     priv = chomp(cells[0].text)
                 action_name = priv
                 description = chomp(cells[1].text)
-                access_level = chomp(cells[2].text)
+                access_level = chomp(cells[4].text)
+
+                if "," in access_level:
+                    # TODO: priotize access level and choose the one with highest impact
+                    access_level = access_level.split(",")[0]
+
                 # Access Level #####
                 # access_level_overrides_cfg will only be true if the service in question is present
                 # in the overrides YML file
@@ -290,10 +295,10 @@ def create_database(destination_directory: str | Path, access_level_overrides_fi
                 #     access_level = access_level
                 resource_types = {}
                 resource_types_lower_name = {}
-                resource_cell = 3
+                resource_cell = 2
 
                 while rowspan > 0:
-                    if len(cells) == 3 or len(cells) == 6:
+                    if len(cells) == 2 or len(cells) == 5:
                         # ec2:RunInstances contains a few "scenarios" which start in the
                         # description field, len(cells) is 5.
                         # I'm ignoring these as I don't know how to handle them.
@@ -309,12 +314,8 @@ def create_database(destination_directory: str | Path, access_level_overrides_fi
                             if condition_keys_element.text != ""
                         ]
 
-                        dependent_actions_element = cells[resource_cell + 2]
+                        # TODO: decide what to do with dependent_actions, which are not included in the docs anymore
                         dependent_actions = []
-                        if dependent_actions_element.text != "":
-                            for action_element in dependent_actions_element.find_all("p"):
-                                chomped_action = chomp(action_element.text)
-                                dependent_actions.append(sanitize_service_name(chomped_action))
                         if "*" in resource_type:
                             required = True
                             resource_type = resource_type.strip("*")

@@ -210,7 +210,6 @@ class WritePolicyWithLibraryOnly(unittest.TestCase):
             "RdsReadSnapshot",
             "RdsReadSubgrp",
             "RdsReadTargetgroup",
-            "MultMultNone",
         ]
         # In the real world, we would want to minimize, but that would just result in two different Sids:
         #   RdsMult
@@ -222,7 +221,7 @@ class WritePolicyWithLibraryOnly(unittest.TestCase):
         for statement in policy.get("Statement"):
             statement_ids.append(statement.get("Sid"))
         for expected_sid in expected_statement_ids:
-            self.assertTrue(expected_sid in statement_ids)
+            self.assertIn(expected_sid, statement_ids)
 
     def test_gh_237_ssm_arns_with_paths(self):
         """test_gh_237_ssm_arns_with_paths: Test GitHub issue #204 with resource ARN paths"""
