@@ -127,6 +127,8 @@ class ARN:
             # and length of the arn_format_list should be the same as split_resource_string_to_test
             # If all conditions match, then the ARN format is the same.
             if elem:
+                if idx >= len(split_resource_string_to_test):
+                    return False
                 if elem == split_resource_string_to_test[idx] or split_resource_string_to_test[idx] == "*":
                     pass
                 else:
