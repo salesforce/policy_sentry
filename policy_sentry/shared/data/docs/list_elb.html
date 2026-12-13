@@ -1,0 +1,2737 @@
+<!DOCTYPE html>
+<html lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <title>
+   Actions, resources, and condition keys for AWS Elastic Load Balancing - Service Authorization Reference
+  </title>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="/assets" name="assets_root"/>
+  <meta content="list_elb" name="target_state"/>
+  <meta content="list_elb" name="default_state"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="shortcut icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_elb.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_elb.md" rel="alternate" title="Markdown version" type="text/markdown"/>
+  <meta content="Lists all of the available service-specific operations, resources, actions, and condition keys that can be used in IAM policies to control access to AWS Elastic Load Balancing." name="description"/>
+  <meta content="IAD" name="deployment_region"/>
+  <meta content="Service Authorization Reference" name="product"/>
+  <meta content="Service Authorization Reference" name="guide"/>
+  <meta content="Provides a list of the actions, resources, and condition keys supported by each AWS service that can be used in an IAM policy." name="abstract"/>
+  <meta content="en_us" name="guide-locale"/>
+  <meta content="toc-contents.json" name="tocs"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_elb.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_elb.html" hreflang="id-id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_elb.html" hreflang="id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_elb.html" hreflang="de-de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_elb.html" hreflang="de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_elb.html" hreflang="en-us" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_elb.html" hreflang="en" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_elb.html" hreflang="es-es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_elb.html" hreflang="es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_elb.html" hreflang="fr-fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_elb.html" hreflang="fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_elb.html" hreflang="it-it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_elb.html" hreflang="it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_elb.html" hreflang="ja-jp" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_elb.html" hreflang="ja" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_elb.html" hreflang="ko-kr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_elb.html" hreflang="ko" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_elb.html" hreflang="pt-br" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_elb.html" hreflang="pt" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_cn/service-authorization/latest/reference/list_elb.html" hreflang="zh-cn" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_tw/service-authorization/latest/reference/list_elb.html" hreflang="zh-tw" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_elb.html" hreflang="x-default" rel="alternate"/>
+  <meta content="Service Authorization Docs" name="feedback-item"/>
+  <meta content="Service Authorization Reference" name="this_doc_product"/>
+  <meta content="Service Authorization Reference" name="this_doc_guide"/>
+  <head xmlns="http://www.w3.org/1999/xhtml">
+   <script defer="" src="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.js">
+   </script>
+   <link href="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.css" rel="stylesheet"/>
+  </head>
+  <script data-config="{'appEntity':'aws-documentation','region':'us-east-1','service':'iam'}" defer="" id="awsc-panorama-bundle" src="https://prod.pa.cdn.uis.awsstatic.com/panorama-nav-init.js" type="text/javascript">
+  </script>
+  <meta id="panorama-serviceSubSection" value="Service Authorization Reference"/>
+  <meta id="panorama-serviceConsolePage" value="Actions, resources, and condition keys for AWS Elastic Load Balancing"/>
+ </head>
+ <body class="awsdocs awsui">
+  <div class="awsdocs-container">
+   <p>
+    <a href="list_elb.md">
+     View a markdown version of this page
+    </a>
+   </p>
+   <awsdocs-header>
+   </awsdocs-header>
+   <awsui-app-layout class="awsui-util-no-gutters" header-selector="awsdocs-header" id="app-layout" navigation-change="$ctrl.onNavChange($event)" navigation-hide="false" navigation-open="$ctrl.navOpen" navigation-width="$ctrl.navWidth" ng-controller="ContentController as $ctrl" tools-change="$ctrl.onToolsChange($event)" tools-hide="$ctrl.hideTools" tools-open="$ctrl.toolsOpen" tools-width="$ctrl.toolsWidth">
+    <div dom-region="navigation" id="guide-toc">
+     <awsdocs-toc>
+     </awsdocs-toc>
+    </div>
+    <div dom-region="content" id="main-column" tabindex="-1">
+     <awsdocs-view class="awsdocs-view">
+      <div id="awsdocs-content">
+       <head>
+        <title>
+         Actions, resources, and condition keys for AWS Elastic Load Balancing - Service Authorization Reference
+        </title>
+        <meta content="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_elb" name="pdf"/>
+        <meta content="https://repost.aws/tags/TAO7Z4bI5hQVWMiYFs34QhIA" name="forums"/>
+        <meta content="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service%20Authorization%20Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_elb.html" name="feedback"/>
+        <meta content="feedbackyes.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_elb.html" name="feedback-yes"/>
+        <meta content="feedbackno.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_elb.html" name="feedback-no"/>
+        <script type="application/ld+json">
+         {
+    "@context" : "https://schema.org",
+    "@type" : "BreadcrumbList",
+    "itemListElement" : [
+      {
+        "@type" : "ListItem",
+        "position" : 1,
+        "name" : "AWS",
+        "item" : "https://aws.amazon.com"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 2,
+        "name" : "Identity and Access Management",
+        "item" : "https://docs.aws.amazon.com/iam/index.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 3,
+        "name" : "Service Authorization Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 4,
+        "name" : "Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 5,
+        "name" : "Actions, resources, and condition keys for AWS services",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 6,
+        "name" : "Actions, resources, and condition keys for AWS Elastic Load Balancing",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      }
+    ]
+}
+        </script>
+       </head>
+       <body>
+        <div id="main">
+         <div style="display: none">
+          <a href="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_elb" rel="noopener noreferrer" target="_blank" title="Open PDF">
+          </a>
+         </div>
+         <div class="breadcrumb" id="breadcrumbs">
+          <a href="/index.html">
+           Documentation
+          </a>
+          <a href="/iam/index.html">
+           Identity and Access Management
+          </a>
+          <a href="reference.html">
+           Service Authorization Reference
+          </a>
+         </div>
+         <div id="page-toc-src">
+          <a href="#list_elb-operations">
+           Operations
+          </a>
+          <a href="#list_elb-actions-as-permissions">
+           Actions
+          </a>
+          <a href="#list_elb-resources-for-iam-policies">
+           Resource types
+          </a>
+          <a href="#list_elb-policy-keys">
+           Condition keys
+          </a>
+         </div>
+         <div class="awsui-util-container" id="main-content">
+          <div id="main-col-body">
+           <awsdocs-language-banner data-service="$ctrl.pageService">
+           </awsdocs-language-banner>
+           <h1 class="topictitle" id="list_elb">
+            Actions, resources, and condition keys for AWS Elastic Load Balancing
+           </h1>
+           <div class="awsdocs-page-header-container">
+            <awsdocs-page-header>
+            </awsdocs-page-header>
+            <awsdocs-filter-selector id="awsdocs-filter-selector">
+            </awsdocs-filter-selector>
+           </div>
+           <p>
+            AWS Elastic Load Balancing (service prefix:
+            <code class="code">
+             elasticloadbalancing
+            </code>
+            ) provides the following
+    service-specific operations, resources, actions, and condition keys for use in IAM permission
+    policies.
+           </p>
+           <p>
+            References:
+           </p>
+           <div class="itemizedlist">
+            <ul class="itemizedlist">
+             <li class="listitem">
+              <p>
+               Learn how to
+               <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/">
+                configure this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View a list of the
+               <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/">
+                API operations available for
+            this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               Learn how to secure this service and its resources by
+               <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/load-balancer-authentication-access-control.html">
+                using IAM
+               </a>
+               permission policies.
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View the
+               <a href="https://servicereference.us-east-1.amazonaws.com/v1/elasticloadbalancing/elasticloadbalancing.json" rel="noopener noreferrer" target="_blank">
+                <span>
+                 programmatic service authorization
+            reference
+                </span>
+                <awsui-icon class="awsdocs-link-icon" name="external">
+                </awsui-icon>
+               </a>
+               for this service.
+              </p>
+             </li>
+            </ul>
+           </div>
+           <div class="highlights" id="inline-topiclist">
+            <h2 class="awsdocs-topiclist-title">
+             Topics
+            </h2>
+            <ul>
+             <li>
+              <p>
+               <a href="#list_elb-operations">
+                API operations defined by AWS Elastic Load Balancing
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_elb-actions-as-permissions">
+                Actions defined by AWS Elastic Load Balancing
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_elb-resources-for-iam-policies">
+                Resource types defined by AWS Elastic Load Balancing
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_elb-policy-keys">
+                Condition keys for AWS Elastic Load Balancing
+               </a>
+              </p>
+             </li>
+            </ul>
+           </div>
+           <h2 id="list_elb-operations">
+            API operations defined by AWS Elastic Load Balancing
+           </h2>
+           <p>
+            The following table maps API operations to the IAM actions they authorize. Only condition keys that have static values for the given API and action are listed; for the full set of condition keys supported by each action, see the
+            <a href="#list_elb-actions-as-permissions">
+             Actions table
+            </a>
+            .
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e1">
+              <thead>
+               <tr>
+                <th>
+                 Operation
+                </th>
+                <th>
+                 IAM action
+                </th>
+                <th>
+                 Condition key
+                </th>
+                <th>
+                 Possible value(s)
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-AddTags">
+                 </span>
+                 AddTags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-AddTags">
+                  elasticloadbalancing:AddTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-ApplySecurityGroupsToLoadBalancer">
+                 </span>
+                 ApplySecurityGroupsToLoadBalancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-ApplySecurityGroupsToLoadBalancer">
+                  elasticloadbalancing:ApplySecurityGroupsToLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-AttachLoadBalancerToSubnets">
+                 </span>
+                 AttachLoadBalancerToSubnets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-AttachLoadBalancerToSubnets">
+                  elasticloadbalancing:AttachLoadBalancerToSubnets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-ConfigureHealthCheck">
+                 </span>
+                 ConfigureHealthCheck
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-ConfigureHealthCheck">
+                  elasticloadbalancing:ConfigureHealthCheck
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-CreateAppCookieStickinessPolicy">
+                 </span>
+                 CreateAppCookieStickinessPolicy
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-CreateAppCookieStickinessPolicy">
+                  elasticloadbalancing:CreateAppCookieStickinessPolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-CreateLBCookieStickinessPolicy">
+                 </span>
+                 CreateLBCookieStickinessPolicy
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-CreateLBCookieStickinessPolicy">
+                  elasticloadbalancing:CreateLBCookieStickinessPolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-CreateLoadBalancer">
+                 </span>
+                 CreateLoadBalancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-AddTags">
+                  elasticloadbalancing:AddTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-CreateLoadBalancer">
+                  elasticloadbalancing:CreateLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-CreateLoadBalancerListeners">
+                 </span>
+                 CreateLoadBalancerListeners
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-CreateLoadBalancerListeners">
+                  elasticloadbalancing:CreateLoadBalancerListeners
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-CreateLoadBalancerPolicy">
+                 </span>
+                 CreateLoadBalancerPolicy
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-CreateLoadBalancerPolicy">
+                  elasticloadbalancing:CreateLoadBalancerPolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DeleteLoadBalancer">
+                 </span>
+                 DeleteLoadBalancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DeleteLoadBalancer">
+                  elasticloadbalancing:DeleteLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DeleteLoadBalancerListeners">
+                 </span>
+                 DeleteLoadBalancerListeners
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DeleteLoadBalancerListeners">
+                  elasticloadbalancing:DeleteLoadBalancerListeners
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DeleteLoadBalancerPolicy">
+                 </span>
+                 DeleteLoadBalancerPolicy
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DeleteLoadBalancerPolicy">
+                  elasticloadbalancing:DeleteLoadBalancerPolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DeregisterInstancesFromLoadBalancer">
+                 </span>
+                 DeregisterInstancesFromLoadBalancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DeregisterInstancesFromLoadBalancer">
+                  elasticloadbalancing:DeregisterInstancesFromLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DescribeAccountLimits">
+                 </span>
+                 DescribeAccountLimits
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/API_DescribeAccountLimits.html">
+                  elasticloadbalancing:DescribeAccountLimits
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DescribeInstanceHealth">
+                 </span>
+                 DescribeInstanceHealth
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DescribeInstanceHealth">
+                  elasticloadbalancing:DescribeInstanceHealth
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DescribeLoadBalancerAttributes">
+                 </span>
+                 DescribeLoadBalancerAttributes
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DescribeLoadBalancerAttributes">
+                  elasticloadbalancing:DescribeLoadBalancerAttributes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DescribeLoadBalancerPolicies">
+                 </span>
+                 DescribeLoadBalancerPolicies
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DescribeLoadBalancerPolicies">
+                  elasticloadbalancing:DescribeLoadBalancerPolicies
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DescribeLoadBalancerPolicyTypes">
+                 </span>
+                 DescribeLoadBalancerPolicyTypes
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DescribeLoadBalancerPolicyTypes">
+                  elasticloadbalancing:DescribeLoadBalancerPolicyTypes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DescribeLoadBalancers">
+                 </span>
+                 DescribeLoadBalancers
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DescribeLoadBalancers">
+                  elasticloadbalancing:DescribeLoadBalancers
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DescribeTags">
+                 </span>
+                 DescribeTags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DescribeTags">
+                  elasticloadbalancing:DescribeTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DetachLoadBalancerFromSubnets">
+                 </span>
+                 DetachLoadBalancerFromSubnets
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DetachLoadBalancerFromSubnets">
+                  elasticloadbalancing:DetachLoadBalancerFromSubnets
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-DisableAvailabilityZonesForLoadBalancer">
+                 </span>
+                 DisableAvailabilityZonesForLoadBalancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-DisableAvailabilityZonesForLoadBalancer">
+                  elasticloadbalancing:DisableAvailabilityZonesForLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-EnableAvailabilityZonesForLoadBalancer">
+                 </span>
+                 EnableAvailabilityZonesForLoadBalancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-EnableAvailabilityZonesForLoadBalancer">
+                  elasticloadbalancing:EnableAvailabilityZonesForLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-ModifyLoadBalancerAttributes">
+                 </span>
+                 ModifyLoadBalancerAttributes
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-ModifyLoadBalancerAttributes">
+                  elasticloadbalancing:ModifyLoadBalancerAttributes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-RegisterInstancesWithLoadBalancer">
+                 </span>
+                 RegisterInstancesWithLoadBalancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-RegisterInstancesWithLoadBalancer">
+                  elasticloadbalancing:RegisterInstancesWithLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-RemoveTags">
+                 </span>
+                 RemoveTags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-RemoveTags">
+                  elasticloadbalancing:RemoveTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-SetLoadBalancerListenerSSLCertificate">
+                 </span>
+                 SetLoadBalancerListenerSSLCertificate
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-SetLoadBalancerListenerSSLCertificate">
+                  elasticloadbalancing:SetLoadBalancerListenerSSLCertificate
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-SetLoadBalancerPoliciesForBackendServer">
+                 </span>
+                 SetLoadBalancerPoliciesForBackendServer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-SetLoadBalancerPoliciesForBackendServer">
+                  elasticloadbalancing:SetLoadBalancerPoliciesForBackendServer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-operation-SetLoadBalancerPoliciesOfListener">
+                 </span>
+                 SetLoadBalancerPoliciesOfListener
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-action-SetLoadBalancerPoliciesOfListener">
+                  elasticloadbalancing:SetLoadBalancerPoliciesOfListener
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_elb-actions-as-permissions">
+            Actions defined by AWS Elastic Load Balancing
+           </h2>
+           <p>
+            You can specify the following actions in the
+            <code class="code">
+             Action
+            </code>
+            element of an IAM
+        policy statement. For each action, the table lists the resource types and condition keys
+        supported by that action. Use policies to grant permissions to perform an operation in AWS.
+        When you use an action in a policy, you usually allow or deny access to the API operation or CLI
+        command with the same name. However, in some cases, a single action controls access to more
+        than one operation. Alternatively, some operations require several different actions.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e2">
+              <thead>
+               <tr>
+                <th>
+                 Actions
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Resource types (*required)
+                </th>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-AddTags">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_AddTags.html">
+                  AddTags
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to add the specified tags to the specified load balancer. Each load balancer can have a maximum of 10 tags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_CreateAction">
+                  elasticloadbalancing:CreateAction
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-ApplySecurityGroupsToLoadBalancer">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_ApplySecurityGroupsToLoadBalancer.html">
+                  ApplySecurityGroupsToLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to associate one or more security groups with your load balancer in a virtual private cloud (VPC)
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_SecurityGroup">
+                  elasticloadbalancing:SecurityGroup
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-AttachLoadBalancerToSubnets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_AttachLoadBalancerToSubnets.html">
+                  AttachLoadBalancerToSubnets
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to add one or more subnets to the set of configured subnets for the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_Subnet">
+                  elasticloadbalancing:Subnet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-ConfigureHealthCheck">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_ConfigureHealthCheck.html">
+                  ConfigureHealthCheck
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to specify the health check settings to use when evaluating the health state of your back-end instances
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-CreateAppCookieStickinessPolicy">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_CreateAppCookieStickinessPolicy.html">
+                  CreateAppCookieStickinessPolicy
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to generate a stickiness policy with sticky session lifetimes that follow that of an application-generated cookie
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-CreateLBCookieStickinessPolicy">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_CreateLBCookieStickinessPolicy.html">
+                  CreateLBCookieStickinessPolicy
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to generate a stickiness policy with sticky session lifetimes controlled by the lifetime of the browser (user-agent) or a specified expiration period
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-CreateLoadBalancer">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_CreateLoadBalancer.html">
+                  CreateLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ListenerProtocol">
+                  elasticloadbalancing:ListenerProtocol
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_Scheme">
+                  elasticloadbalancing:Scheme
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_SecurityGroup">
+                  elasticloadbalancing:SecurityGroup
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_Subnet">
+                  elasticloadbalancing:Subnet
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-CreateLoadBalancerListeners">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_CreateLoadBalancerListeners.html">
+                  CreateLoadBalancerListeners
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create one or more listeners for the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ListenerProtocol">
+                  elasticloadbalancing:ListenerProtocol
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-CreateLoadBalancerPolicy">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_CreateLoadBalancerPolicy.html">
+                  CreateLoadBalancerPolicy
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a policy with the specified attributes for the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_SecurityPolicy">
+                  elasticloadbalancing:SecurityPolicy
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DeleteLoadBalancer">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DeleteLoadBalancer.html">
+                  DeleteLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DeleteLoadBalancerListeners">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DeleteLoadBalancerListeners.html">
+                  DeleteLoadBalancerListeners
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete the specified listeners from the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DeleteLoadBalancerPolicy">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DeleteLoadBalancerPolicy.html">
+                  DeleteLoadBalancerPolicy
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete the specified policy from the specified load balancer. This policy must not be enabled for any listeners
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DeregisterInstancesFromLoadBalancer">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DeregisterInstancesFromLoadBalancer.html">
+                  DeregisterInstancesFromLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to deregister the specified instances from the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DescribeInstanceHealth">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DescribeInstanceHealth.html">
+                  DescribeInstanceHealth
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to describe the state of the specified instances with respect to the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DescribeLoadBalancerAttributes">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DescribeLoadBalancerAttributes.html">
+                  DescribeLoadBalancerAttributes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to describe the attributes for the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DescribeLoadBalancerPolicies">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DescribeLoadBalancerPolicies.html">
+                  DescribeLoadBalancerPolicies
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to describe the specified policies
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DescribeLoadBalancerPolicyTypes">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DescribeLoadBalancerPolicyTypes.html">
+                  DescribeLoadBalancerPolicyTypes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to describe the specified load balancer policy types
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DescribeLoadBalancers">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DescribeLoadBalancers.html">
+                  DescribeLoadBalancers
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to describe the specified the load balancers. If no load balancers are specified, the call describes all of your load balancers
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DescribeTags">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DescribeTags.html">
+                  DescribeTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to describe the tags associated with the specified load balancers
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DetachLoadBalancerFromSubnets">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DetachLoadBalancerFromSubnets.html">
+                  DetachLoadBalancerFromSubnets
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to remove the specified subnets from the set of configured subnets for the load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-DisableAvailabilityZonesForLoadBalancer">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_DisableAvailabilityZonesForLoadBalancer.html">
+                  DisableAvailabilityZonesForLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to remove the specified Availability Zones from the set of Availability Zones for the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-EnableAvailabilityZonesForLoadBalancer">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_EnableAvailabilityZonesForLoadBalancer.html">
+                  EnableAvailabilityZonesForLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to add the specified Availability Zones to the set of Availability Zones for the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-ModifyLoadBalancerAttributes">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_ModifyLoadBalancerAttributes.html">
+                  ModifyLoadBalancerAttributes
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to modify the attributes of the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-RegisterInstancesWithLoadBalancer">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_RegisterInstancesWithLoadBalancer.html">
+                  RegisterInstancesWithLoadBalancer
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to add the specified instances to the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-RemoveTags">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_RemoveTags.html">
+                  RemoveTags
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to remove one or more tags from the specified load balancer
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-SetLoadBalancerListenerSSLCertificate">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_SetLoadBalancerListenerSSLCertificate.html">
+                  SetLoadBalancerListenerSSLCertificate
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to set the certificate that terminates the specified listener's SSL connections
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-SetLoadBalancerPoliciesForBackendServer">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_SetLoadBalancerPoliciesForBackendServer.html">
+                  SetLoadBalancerPoliciesForBackendServer
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to replace the set of policies associated with the specified port on which the back-end server is listening with a new set of policies
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_elb-action-SetLoadBalancerPoliciesOfListener">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/2012-06-01/APIReference/API_SetLoadBalancerPoliciesOfListener.html">
+                  SetLoadBalancerPoliciesOfListener
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to replace the current set of policies for the specified load balancer port with the specified set of policies
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-resource-loadbalancer">
+                  loadbalancer*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_SecurityPolicy">
+                  elasticloadbalancing:SecurityPolicy
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_elb-resources-for-iam-policies">
+            Resource types defined by AWS Elastic Load Balancing
+           </h2>
+           <p>
+            The following resource types are defined by this service and can be used in the
+            <code class="code">
+             Resource
+            </code>
+            element of IAM permission policy statements.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e3">
+              <thead>
+               <tr>
+                <th>
+                 Resource types
+                </th>
+                <th>
+                 ARN
+                </th>
+                <th>
+                 Condition keys
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-resource-loadbalancer">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html">
+                  loadbalancer
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:elasticloadbalancing:${Region}:${Account}:loadbalancer/${LoadBalancerName}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_elb-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_elb-policy-keys">
+            Condition keys for AWS Elastic Load Balancing
+           </h2>
+           <p>
+            AWS Elastic Load Balancing defines the following condition keys that can be used in the
+            <code class="code">
+             Condition
+            </code>
+            element of an IAM policy.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e4">
+              <thead>
+               <tr>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Type
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-aws_RequestTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-requesttag">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by a tag key and value pair that is allowed in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-aws_ResourceTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-resourcetag">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by a tag key and value pair of a resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-aws_TagKeys">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-tagkeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by a list of tag keys that are allowed in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-elasticloadbalancing_CreateAction">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/tagging-resources-during-creation.html">
+                  elasticloadbalancing:CreateAction
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the name of a resource-creating API action
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-elasticloadbalancing_ListenerProtocol">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/security_iam_service-with-iam.html#listenerprotocol-condition">
+                  elasticloadbalancing:ListenerProtocol
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the listener protocols that are allowed in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-elasticloadbalancing_ResourceTag_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-resourcetag">
+                  elasticloadbalancing:ResourceTag/
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the preface string for a tag key and value pair that are attached to a resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-elasticloadbalancing_ResourceTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-resourcetag">
+                  elasticloadbalancing:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the preface string for a tag key and value pair that are attached to a resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-elasticloadbalancing_Scheme">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/security_iam_service-with-iam.html#scheme-condition">
+                  elasticloadbalancing:Scheme
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the load balancer scheme that are allowed in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-elasticloadbalancing_SecurityGroup">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/security_iam_service-with-iam.html#securitygroup-condition">
+                  elasticloadbalancing:SecurityGroup
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the security-group IDs that are allowed in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-elasticloadbalancing_SecurityPolicy">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/security_iam_service-with-iam.html#securitypolicy-condition">
+                  elasticloadbalancing:SecurityPolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the SSL Security Policies that are allowed in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_elb-elasticloadbalancing_Subnet">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/security_iam_service-with-iam.html#subnet-condition">
+                  elasticloadbalancing:Subnet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the subnet IDs that are allowed in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <awsdocs-copyright class="copyright-print">
+           </awsdocs-copyright>
+           <awsdocs-thumb-feedback right-edge="{{$ctrl.thumbFeedbackRightEdge}}">
+           </awsdocs-thumb-feedback>
+          </div>
+          <noscript>
+           <div>
+            <div>
+             <div>
+              <div id="js_error_message">
+               <p>
+                <img alt="Warning" src="https://d1ge0kk1l5kms0.cloudfront.net/images/G/01/webservices/console/warning.png"/>
+                <strong>
+                 Javascript is disabled or is unavailable in your browser.
+                </strong>
+               </p>
+               <p>
+                To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions.
+               </p>
+              </div>
+             </div>
+            </div>
+           </div>
+          </noscript>
+          <div class="awsui-util-font-size-0" id="main-col-footer">
+           <div id="doc-conventions">
+            <a href="/general/latest/gr/docconventions.html" target="_top">
+             Document Conventions
+            </a>
+           </div>
+           <div class="prev-next">
+            <div accesskey="p" class="prev-link" href="./list_drs.html" id="previous">
+             AWS Elastic Disaster Recovery (drs)
+            </div>
+            <div accesskey="n" class="next-link" href="./list_elb-v2.html" id="next">
+             AWS Elastic Load Balancing V2 (elasticloadbalancing)
+            </div>
+           </div>
+          </div>
+          <awsdocs-page-utilities>
+          </awsdocs-page-utilities>
+         </div>
+         <div id="quick-feedback-yes" style="display: none;">
+          <div class="title">
+           Did this page help you? - Yes
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know we're doing a good job!
+           </p>
+           <p>
+            If you've got a moment, please tell us what we did right so we can do more of it.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_elb.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+         <div id="quick-feedback-no" style="display: none;">
+          <div class="title">
+           Did this page help you? - No
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know this page needs work. We're sorry we let you down.
+           </p>
+           <p>
+            If you've got a moment, please tell us how we can make the documentation better.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_elb.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+        </div>
+       </body>
+      </div>
+     </awsdocs-view>
+     <div class="page-loading-indicator" id="page-loading-indicator">
+      <awsui-spinner size="large">
+      </awsui-spinner>
+     </div>
+    </div>
+    <div dom-region="tools" id="tools-panel">
+     <awsdocs-tools-panel id="awsdocs-tools-panel">
+     </awsdocs-tools-panel>
+    </div>
+   </awsui-app-layout>
+   <awsdocs-cookie-banner class="doc-cookie-banner">
+   </awsdocs-cookie-banner>
+  </div>
+ </body>
+</html>

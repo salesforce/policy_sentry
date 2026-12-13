@@ -1,0 +1,2479 @@
+<!DOCTYPE html>
+<html lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <title>
+   Actions, resources, and condition keys for Amazon MQ - Service Authorization Reference
+  </title>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="/assets" name="assets_root"/>
+  <meta content="list_mq" name="target_state"/>
+  <meta content="list_mq" name="default_state"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="shortcut icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_mq.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_mq.md" rel="alternate" title="Markdown version" type="text/markdown"/>
+  <meta content="Lists all of the available service-specific operations, resources, actions, and condition keys that can be used in IAM policies to control access to Amazon MQ." name="description"/>
+  <meta content="IAD" name="deployment_region"/>
+  <meta content="Service Authorization Reference" name="product"/>
+  <meta content="Service Authorization Reference" name="guide"/>
+  <meta content="Provides a list of the actions, resources, and condition keys supported by each AWS service that can be used in an IAM policy." name="abstract"/>
+  <meta content="en_us" name="guide-locale"/>
+  <meta content="toc-contents.json" name="tocs"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_mq.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_mq.html" hreflang="id-id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_mq.html" hreflang="id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_mq.html" hreflang="de-de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_mq.html" hreflang="de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_mq.html" hreflang="en-us" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_mq.html" hreflang="en" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_mq.html" hreflang="es-es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_mq.html" hreflang="es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_mq.html" hreflang="fr-fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_mq.html" hreflang="fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_mq.html" hreflang="it-it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_mq.html" hreflang="it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_mq.html" hreflang="ja-jp" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_mq.html" hreflang="ja" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_mq.html" hreflang="ko-kr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_mq.html" hreflang="ko" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_mq.html" hreflang="pt-br" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_mq.html" hreflang="pt" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_cn/service-authorization/latest/reference/list_mq.html" hreflang="zh-cn" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_tw/service-authorization/latest/reference/list_mq.html" hreflang="zh-tw" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_mq.html" hreflang="x-default" rel="alternate"/>
+  <meta content="Service Authorization Docs" name="feedback-item"/>
+  <meta content="Service Authorization Reference" name="this_doc_product"/>
+  <meta content="Service Authorization Reference" name="this_doc_guide"/>
+  <head xmlns="http://www.w3.org/1999/xhtml">
+   <script defer="" src="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.js">
+   </script>
+   <link href="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.css" rel="stylesheet"/>
+  </head>
+  <script data-config="{'appEntity':'aws-documentation','region':'us-east-1','service':'iam'}" defer="" id="awsc-panorama-bundle" src="https://prod.pa.cdn.uis.awsstatic.com/panorama-nav-init.js" type="text/javascript">
+  </script>
+  <meta id="panorama-serviceSubSection" value="Service Authorization Reference"/>
+  <meta id="panorama-serviceConsolePage" value="Actions, resources, and condition keys for Amazon MQ"/>
+ </head>
+ <body class="awsdocs awsui">
+  <div class="awsdocs-container">
+   <p>
+    <a href="list_mq.md">
+     View a markdown version of this page
+    </a>
+   </p>
+   <awsdocs-header>
+   </awsdocs-header>
+   <awsui-app-layout class="awsui-util-no-gutters" header-selector="awsdocs-header" id="app-layout" navigation-change="$ctrl.onNavChange($event)" navigation-hide="false" navigation-open="$ctrl.navOpen" navigation-width="$ctrl.navWidth" ng-controller="ContentController as $ctrl" tools-change="$ctrl.onToolsChange($event)" tools-hide="$ctrl.hideTools" tools-open="$ctrl.toolsOpen" tools-width="$ctrl.toolsWidth">
+    <div dom-region="navigation" id="guide-toc">
+     <awsdocs-toc>
+     </awsdocs-toc>
+    </div>
+    <div dom-region="content" id="main-column" tabindex="-1">
+     <awsdocs-view class="awsdocs-view">
+      <div id="awsdocs-content">
+       <head>
+        <title>
+         Actions, resources, and condition keys for Amazon MQ - Service Authorization Reference
+        </title>
+        <meta content="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_mq" name="pdf"/>
+        <meta content="https://repost.aws/tags/TAO7Z4bI5hQVWMiYFs34QhIA" name="forums"/>
+        <meta content="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service%20Authorization%20Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_mq.html" name="feedback"/>
+        <meta content="feedbackyes.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_mq.html" name="feedback-yes"/>
+        <meta content="feedbackno.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_mq.html" name="feedback-no"/>
+        <script type="application/ld+json">
+         {
+    "@context" : "https://schema.org",
+    "@type" : "BreadcrumbList",
+    "itemListElement" : [
+      {
+        "@type" : "ListItem",
+        "position" : 1,
+        "name" : "AWS",
+        "item" : "https://aws.amazon.com"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 2,
+        "name" : "Identity and Access Management",
+        "item" : "https://docs.aws.amazon.com/iam/index.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 3,
+        "name" : "Service Authorization Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 4,
+        "name" : "Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 5,
+        "name" : "Actions, resources, and condition keys for AWS services",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 6,
+        "name" : "Actions, resources, and condition keys for Amazon MQ",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      }
+    ]
+}
+        </script>
+       </head>
+       <body>
+        <div id="main">
+         <div style="display: none">
+          <a href="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_mq" rel="noopener noreferrer" target="_blank" title="Open PDF">
+          </a>
+         </div>
+         <div class="breadcrumb" id="breadcrumbs">
+          <a href="/index.html">
+           Documentation
+          </a>
+          <a href="/iam/index.html">
+           Identity and Access Management
+          </a>
+          <a href="reference.html">
+           Service Authorization Reference
+          </a>
+         </div>
+         <div id="page-toc-src">
+          <a href="#list_mq-operations">
+           Operations
+          </a>
+          <a href="#list_mq-actions-as-permissions">
+           Actions
+          </a>
+          <a href="#list_mq-permission-only-actions">
+           Permission-only actions
+          </a>
+          <a href="#list_mq-resources-for-iam-policies">
+           Resource types
+          </a>
+          <a href="#list_mq-policy-keys">
+           Condition keys
+          </a>
+         </div>
+         <div class="awsui-util-container" id="main-content">
+          <div id="main-col-body">
+           <awsdocs-language-banner data-service="$ctrl.pageService">
+           </awsdocs-language-banner>
+           <h1 class="topictitle" id="list_mq">
+            Actions, resources, and condition keys for Amazon MQ
+           </h1>
+           <div class="awsdocs-page-header-container">
+            <awsdocs-page-header>
+            </awsdocs-page-header>
+            <awsdocs-filter-selector id="awsdocs-filter-selector">
+            </awsdocs-filter-selector>
+           </div>
+           <p>
+            Amazon MQ (service prefix:
+            <code class="code">
+             mq
+            </code>
+            ) provides the following
+    service-specific operations, resources, actions, and condition keys for use in IAM permission
+    policies.
+           </p>
+           <p>
+            References:
+           </p>
+           <div class="itemizedlist">
+            <ul class="itemizedlist">
+             <li class="listitem">
+              <p>
+               Learn how to
+               <a href="https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/welcome.html">
+                configure this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View a list of the
+               <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/">
+                API operations available for
+            this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               Learn how to secure this service and its resources by
+               <a href="https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/security-api-authentication-authorization.html">
+                using IAM
+               </a>
+               permission policies.
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View the
+               <a href="https://servicereference.us-east-1.amazonaws.com/v1/mq/mq.json" rel="noopener noreferrer" target="_blank">
+                <span>
+                 programmatic service authorization
+            reference
+                </span>
+                <awsui-icon class="awsdocs-link-icon" name="external">
+                </awsui-icon>
+               </a>
+               for this service.
+              </p>
+             </li>
+            </ul>
+           </div>
+           <div class="highlights" id="inline-topiclist">
+            <h2 class="awsdocs-topiclist-title">
+             Topics
+            </h2>
+            <ul>
+             <li>
+              <p>
+               <a href="#list_mq-operations">
+                API operations defined by Amazon MQ
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_mq-actions-as-permissions">
+                Actions defined by Amazon MQ
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_mq-permission-only-actions">
+                Permission-only actions for Amazon MQ
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_mq-resources-for-iam-policies">
+                Resource types defined by Amazon MQ
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_mq-policy-keys">
+                Condition keys for Amazon MQ
+               </a>
+              </p>
+             </li>
+            </ul>
+           </div>
+           <h2 id="list_mq-operations">
+            API operations defined by Amazon MQ
+           </h2>
+           <p>
+            The following table maps API operations to the IAM actions they authorize. Only condition keys that have static values for the given API and action are listed; for the full set of condition keys supported by each action, see the
+            <a href="#list_mq-actions-as-permissions">
+             Actions table
+            </a>
+            .
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e1">
+              <thead>
+               <tr>
+                <th>
+                 Operation
+                </th>
+                <th>
+                 IAM action
+                </th>
+                <th>
+                 Condition key
+                </th>
+                <th>
+                 Possible value(s)
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-CreateBroker">
+                 </span>
+                 CreateBroker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-CreateBroker">
+                  mq:CreateBroker
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-CreateTags">
+                  mq:CreateTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_passrole.html">
+                  iam:PassRole
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 iam:PassedToService
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 mq.amazonaws.com
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-CreateConfiguration">
+                 </span>
+                 CreateConfiguration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-CreateConfiguration">
+                  mq:CreateConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-CreateTags">
+                  mq:CreateTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-CreateTags">
+                 </span>
+                 CreateTags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-CreateTags">
+                  mq:CreateTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-CreateUser">
+                 </span>
+                 CreateUser
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-CreateUser">
+                  mq:CreateUser
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DeleteBroker">
+                 </span>
+                 DeleteBroker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DeleteBroker">
+                  mq:DeleteBroker
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DeleteConfiguration">
+                 </span>
+                 DeleteConfiguration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DeleteConfiguration">
+                  mq:DeleteConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DeleteTags">
+                 </span>
+                 DeleteTags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DeleteTags">
+                  mq:DeleteTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DeleteUser">
+                 </span>
+                 DeleteUser
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DeleteUser">
+                  mq:DeleteUser
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DescribeBroker">
+                 </span>
+                 DescribeBroker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DescribeBroker">
+                  mq:DescribeBroker
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DescribeBrokerEngineTypes">
+                 </span>
+                 DescribeBrokerEngineTypes
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DescribeBrokerEngineTypes">
+                  mq:DescribeBrokerEngineTypes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DescribeBrokerInstanceOptions">
+                 </span>
+                 DescribeBrokerInstanceOptions
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DescribeBrokerInstanceOptions">
+                  mq:DescribeBrokerInstanceOptions
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DescribeConfiguration">
+                 </span>
+                 DescribeConfiguration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DescribeConfiguration">
+                  mq:DescribeConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DescribeConfigurationRevision">
+                 </span>
+                 DescribeConfigurationRevision
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DescribeConfigurationRevision">
+                  mq:DescribeConfigurationRevision
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DescribeSharedResources">
+                 </span>
+                 DescribeSharedResources
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DescribeSharedResources">
+                  mq:DescribeSharedResources
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-DescribeUser">
+                 </span>
+                 DescribeUser
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-DescribeUser">
+                  mq:DescribeUser
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-ListBrokers">
+                 </span>
+                 ListBrokers
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-ListBrokers">
+                  mq:ListBrokers
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-ListConfigurationRevisions">
+                 </span>
+                 ListConfigurationRevisions
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-ListConfigurationRevisions">
+                  mq:ListConfigurationRevisions
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-ListConfigurations">
+                 </span>
+                 ListConfigurations
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-ListConfigurations">
+                  mq:ListConfigurations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-ListTags">
+                 </span>
+                 ListTags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-ListTags">
+                  mq:ListTags
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-ListUsers">
+                 </span>
+                 ListUsers
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-ListUsers">
+                  mq:ListUsers
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-Promote">
+                 </span>
+                 Promote
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-Promote">
+                  mq:Promote
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-RebootBroker">
+                 </span>
+                 RebootBroker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-RebootBroker">
+                  mq:RebootBroker
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-UpdateBroker">
+                 </span>
+                 UpdateBroker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-UpdateBroker">
+                  mq:UpdateBroker
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-UpdateBrokerAccessConfiguration">
+                  mq:UpdateBrokerAccessConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_passrole.html">
+                  iam:PassRole
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 iam:PassedToService
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 mq.amazonaws.com
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-UpdateConfiguration">
+                 </span>
+                 UpdateConfiguration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-UpdateConfiguration">
+                  mq:UpdateConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-operation-UpdateUser">
+                 </span>
+                 UpdateUser
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-action-UpdateUser">
+                  mq:UpdateUser
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_mq-actions-as-permissions">
+            Actions defined by Amazon MQ
+           </h2>
+           <p>
+            You can specify the following actions in the
+            <code class="code">
+             Action
+            </code>
+            element of an IAM
+        policy statement. For each action, the table lists the resource types and condition keys
+        supported by that action. Use policies to grant permissions to perform an operation in AWS.
+        When you use an action in a policy, you usually allow or deny access to the API operation or CLI
+        command with the same name. However, in some cases, a single action controls access to more
+        than one operation. Alternatively, some operations require several different actions.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e2">
+              <thead>
+               <tr>
+                <th>
+                 Actions
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Resource types (*required)
+                </th>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-action-CreateBroker">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-brokers.html#rest-api-brokers-methods-post">
+                  CreateBroker
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to create a broker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_mq-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-action-CreateConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-configurations.html#rest-api-configurations-methods-post">
+                  CreateConfiguration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to create a new configuration for the specified configuration name. Amazon MQ uses the default configuration (the engine type and engine version)
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_mq-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-CreateTags">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-tags.html#rest-api-tags-methods-post">
+                  CreateTags
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Grants permission to create tags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_mq-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-configurations">
+                  configurations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_mq-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-CreateUser">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-username.html#rest-api-username-methods-post">
+                  CreateUser
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create an ActiveMQ user
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DeleteBroker">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-broker.html#rest-api-broker-methods-delete">
+                  DeleteBroker
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a broker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DeleteConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-configurations.html#rest-api-configurations-methods-delete">
+                  DeleteConfiguration
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete a configuration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-configurations">
+                  configurations*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DeleteTags">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-tags.html#rest-api-tags-methods-delete">
+                  DeleteTags
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Grants permission to delete tags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_mq-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-configurations">
+                  configurations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_mq-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DeleteUser">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-username.html#rest-api-username-methods-delete">
+                  DeleteUser
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to delete an ActiveMQ user
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DescribeBroker">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-broker.html#rest-api-broker-methods-get">
+                  DescribeBroker
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to return information about the specified broker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DescribeBrokerEngineTypes">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/broker-engine-types.html#broker-engine-types-http-methods">
+                  DescribeBrokerEngineTypes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to return information about broker engines
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DescribeBrokerInstanceOptions">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/broker-instance-options.html#broker-engine-types-http-methods">
+                  DescribeBrokerInstanceOptions
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to return information about the broker instance options
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DescribeConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-configuration.html#rest-api-configuration-methods-get">
+                  DescribeConfiguration
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to return information about the specified configuration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-configurations">
+                  configurations*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DescribeConfigurationRevision">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-configuration-revision.html#rest-api-configuration-revision-methods-get">
+                  DescribeConfigurationRevision
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to return the specified configuration revision for the specified configuration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-configurations">
+                  configurations*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DescribeSharedResources">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/brokers-broker-id-shared-resources.html">
+                  DescribeSharedResources
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to return the resources shared to a broker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-DescribeUser">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-username.html#rest-api-username-methods-get">
+                  DescribeUser
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to return information about an ActiveMQ user
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-action-ListBrokers">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-brokers.html#rest-api-brokers-methods-get">
+                  ListBrokers
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to return a list of all brokers
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-ListConfigurationRevisions">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-revisions.html#rest-api-revisions-methods-get">
+                  ListConfigurationRevisions
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to return a list of all existing revisions for the specified configuration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-configurations">
+                  configurations*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-action-ListConfigurations">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-configurations.html#rest-api-configurations-methods-get">
+                  ListConfigurations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to return a list of all configurations
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-ListTags">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-tags.html#rest-api-tags-methods-get">
+                  ListTags
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Grants permission to return a list of tags
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-configurations">
+                  configurations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-ListUsers">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-users.html#rest-api-users-methods-get">
+                  ListUsers
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to return a list of all ActiveMQ users
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-Promote">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-promote.html#rest-api-promote-methods-post">
+                  Promote
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to promote a broker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-RebootBroker">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-restart.html#rest-api-reboot-methods-post">
+                  RebootBroker
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to reboot a broker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-UpdateBroker">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-broker.html#rest-api-broker-methods-get">
+                  UpdateBroker
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to add a pending configuration change to a broker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-UpdateConfiguration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-configuration.html#rest-api-configuration-methods-put">
+                  UpdateConfiguration
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to update the specified configuration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-configurations">
+                  configurations*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-UpdateUser">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-username.html#rest-api-username-methods-put">
+                  UpdateUser
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to update the information for an ActiveMQ user
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_mq-permission-only-actions">
+            Permission-only actions for Amazon MQ
+           </h2>
+           <p>
+            The following actions are defined by Amazon MQ but are not directly
+      invocable through any API operation. They can only be used in IAM policy statements
+      to grant or deny permissions.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e3">
+              <thead>
+               <tr>
+                <th>
+                 Actions
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Resource types (*required)
+                </th>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-CreateReplicaBroker">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/api-reference/rest-api-brokers.html#rest-api-brokers-methods-post">
+                  CreateReplicaBroker
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to create a replica broker
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_mq-action-UpdateBrokerAccessConfiguration">
+                 </span>
+                 <a href="${AuthZDocPage}#security-api-permissions-reference" rel="noopener noreferrer" target="_blank">
+                  UpdateBrokerAccessConfiguration
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to update RabbitMQ broker authentication and authorization configuration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-resource-brokers">
+                  brokers*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_mq-resources-for-iam-policies">
+            Resource types defined by Amazon MQ
+           </h2>
+           <p>
+            The following resource types are defined by this service and can be used in the
+            <code class="code">
+             Resource
+            </code>
+            element of IAM permission policy statements.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e4">
+              <thead>
+               <tr>
+                <th>
+                 Resource types
+                </th>
+                <th>
+                 ARN
+                </th>
+                <th>
+                 Condition keys
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-resource-brokers">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/amazon-mq-how-it-works.html">
+                  brokers
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:mq:${Region}:${Account}:broker:${BrokerName}:${BrokerId}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-resource-configurations">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/amazon-mq-how-it-works.html">
+                  configurations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:mq:${Region}:${Account}:configuration:${ConfigurationId}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_mq-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_mq-policy-keys">
+            Condition keys for Amazon MQ
+           </h2>
+           <p>
+            Amazon MQ defines the following condition keys that can be used in the
+            <code class="code">
+             Condition
+            </code>
+            element of an IAM policy.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e5">
+              <thead>
+               <tr>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Type
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-aws_RequestTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/security_iam_service-with-iam.html#security_iam_service-with-iam-tags">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the tags that are passed in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-aws_ResourceTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/security_iam_service-with-iam.html#security_iam_service-with-iam-tags">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the tags associated with the resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_mq-aws_TagKeys">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/security_iam_service-with-iam.html#security_iam_service-with-iam-tags">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the tag keys that are passed in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <awsdocs-copyright class="copyright-print">
+           </awsdocs-copyright>
+           <awsdocs-thumb-feedback right-edge="{{$ctrl.thumbFeedbackRightEdge}}">
+           </awsdocs-thumb-feedback>
+          </div>
+          <noscript>
+           <div>
+            <div>
+             <div>
+              <div id="js_error_message">
+               <p>
+                <img alt="Warning" src="https://d1ge0kk1l5kms0.cloudfront.net/images/G/01/webservices/console/warning.png"/>
+                <strong>
+                 Javascript is disabled or is unavailable in your browser.
+                </strong>
+               </p>
+               <p>
+                To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions.
+               </p>
+              </div>
+             </div>
+            </div>
+           </div>
+          </noscript>
+          <div class="awsui-util-font-size-0" id="main-col-footer">
+           <div id="doc-conventions">
+            <a href="/general/latest/gr/docconventions.html" target="_top">
+             Document Conventions
+            </a>
+           </div>
+           <div class="prev-next">
+            <div accesskey="p" class="prev-link" href="./list_monitron.html" id="previous">
+             Amazon Monitron (monitron)
+            </div>
+            <div accesskey="n" class="next-link" href="./list_neptunedata.html" id="next">
+             Amazon Neptune (neptune-db)
+            </div>
+           </div>
+          </div>
+          <awsdocs-page-utilities>
+          </awsdocs-page-utilities>
+         </div>
+         <div id="quick-feedback-yes" style="display: none;">
+          <div class="title">
+           Did this page help you? - Yes
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know we're doing a good job!
+           </p>
+           <p>
+            If you've got a moment, please tell us what we did right so we can do more of it.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_mq.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+         <div id="quick-feedback-no" style="display: none;">
+          <div class="title">
+           Did this page help you? - No
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know this page needs work. We're sorry we let you down.
+           </p>
+           <p>
+            If you've got a moment, please tell us how we can make the documentation better.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_mq.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+        </div>
+       </body>
+      </div>
+     </awsdocs-view>
+     <div class="page-loading-indicator" id="page-loading-indicator">
+      <awsui-spinner size="large">
+      </awsui-spinner>
+     </div>
+    </div>
+    <div dom-region="tools" id="tools-panel">
+     <awsdocs-tools-panel id="awsdocs-tools-panel">
+     </awsdocs-tools-panel>
+    </div>
+   </awsui-app-layout>
+   <awsdocs-cookie-banner class="doc-cookie-banner">
+   </awsdocs-cookie-banner>
+  </div>
+ </body>
+</html>

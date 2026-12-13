@@ -1,0 +1,4911 @@
+<!DOCTYPE html>
+<html lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <title>
+   Actions, resources, and condition keys for Amazon Lex - Service Authorization Reference
+  </title>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="/assets" name="assets_root"/>
+  <meta content="list_lex" name="target_state"/>
+  <meta content="list_lex" name="default_state"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/assets/images/favicon.ico" rel="shortcut icon" type="image/ico"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_lex.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_lex.md" rel="alternate" title="Markdown version" type="text/markdown"/>
+  <meta content="Lists all of the available service-specific operations, resources, actions, and condition keys that can be used in IAM policies to control access to Amazon Lex." name="description"/>
+  <meta content="IAD" name="deployment_region"/>
+  <meta content="Service Authorization Reference" name="product"/>
+  <meta content="Service Authorization Reference" name="guide"/>
+  <meta content="Provides a list of the actions, resources, and condition keys supported by each AWS service that can be used in an IAM policy." name="abstract"/>
+  <meta content="en_us" name="guide-locale"/>
+  <meta content="toc-contents.json" name="tocs"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_lex.html" rel="canonical"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_lex.html" hreflang="id-id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/id_id/service-authorization/latest/reference/list_lex.html" hreflang="id" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_lex.html" hreflang="de-de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/de_de/service-authorization/latest/reference/list_lex.html" hreflang="de" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_lex.html" hreflang="en-us" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_lex.html" hreflang="en" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_lex.html" hreflang="es-es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/es_es/service-authorization/latest/reference/list_lex.html" hreflang="es" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_lex.html" hreflang="fr-fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/fr_fr/service-authorization/latest/reference/list_lex.html" hreflang="fr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_lex.html" hreflang="it-it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/it_it/service-authorization/latest/reference/list_lex.html" hreflang="it" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_lex.html" hreflang="ja-jp" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ja_jp/service-authorization/latest/reference/list_lex.html" hreflang="ja" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_lex.html" hreflang="ko-kr" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/ko_kr/service-authorization/latest/reference/list_lex.html" hreflang="ko" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_lex.html" hreflang="pt-br" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/pt_br/service-authorization/latest/reference/list_lex.html" hreflang="pt" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_cn/service-authorization/latest/reference/list_lex.html" hreflang="zh-cn" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/zh_tw/service-authorization/latest/reference/list_lex.html" hreflang="zh-tw" rel="alternate"/>
+  <link href="https://docs.aws.amazon.com/service-authorization/latest/reference/list_lex.html" hreflang="x-default" rel="alternate"/>
+  <meta content="Service Authorization Docs" name="feedback-item"/>
+  <meta content="Service Authorization Reference" name="this_doc_product"/>
+  <meta content="Service Authorization Reference" name="this_doc_guide"/>
+  <head xmlns="http://www.w3.org/1999/xhtml">
+   <script defer="" src="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.js">
+   </script>
+   <link href="https://docs.aws.amazon.com/assets/r/awsdocs-doc-page.2.0.0.css" rel="stylesheet"/>
+  </head>
+  <script data-config="{'appEntity':'aws-documentation','region':'us-east-1','service':'iam'}" defer="" id="awsc-panorama-bundle" src="https://prod.pa.cdn.uis.awsstatic.com/panorama-nav-init.js" type="text/javascript">
+  </script>
+  <meta id="panorama-serviceSubSection" value="Service Authorization Reference"/>
+  <meta id="panorama-serviceConsolePage" value="Actions, resources, and condition keys for Amazon Lex"/>
+ </head>
+ <body class="awsdocs awsui">
+  <div class="awsdocs-container">
+   <p>
+    <a href="list_lex.md">
+     View a markdown version of this page
+    </a>
+   </p>
+   <awsdocs-header>
+   </awsdocs-header>
+   <awsui-app-layout class="awsui-util-no-gutters" header-selector="awsdocs-header" id="app-layout" navigation-change="$ctrl.onNavChange($event)" navigation-hide="false" navigation-open="$ctrl.navOpen" navigation-width="$ctrl.navWidth" ng-controller="ContentController as $ctrl" tools-change="$ctrl.onToolsChange($event)" tools-hide="$ctrl.hideTools" tools-open="$ctrl.toolsOpen" tools-width="$ctrl.toolsWidth">
+    <div dom-region="navigation" id="guide-toc">
+     <awsdocs-toc>
+     </awsdocs-toc>
+    </div>
+    <div dom-region="content" id="main-column" tabindex="-1">
+     <awsdocs-view class="awsdocs-view">
+      <div id="awsdocs-content">
+       <head>
+        <title>
+         Actions, resources, and condition keys for Amazon Lex - Service Authorization Reference
+        </title>
+        <meta content="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_lex" name="pdf"/>
+        <meta content="https://repost.aws/tags/TAO7Z4bI5hQVWMiYFs34QhIA" name="forums"/>
+        <meta content="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service%20Authorization%20Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_lex.html" name="feedback"/>
+        <meta content="feedbackyes.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_lex.html" name="feedback-yes"/>
+        <meta content="feedbackno.html?topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_lex.html" name="feedback-no"/>
+        <script type="application/ld+json">
+         {
+    "@context" : "https://schema.org",
+    "@type" : "BreadcrumbList",
+    "itemListElement" : [
+      {
+        "@type" : "ListItem",
+        "position" : 1,
+        "name" : "AWS",
+        "item" : "https://aws.amazon.com"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 2,
+        "name" : "Identity and Access Management",
+        "item" : "https://docs.aws.amazon.com/iam/index.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 3,
+        "name" : "Service Authorization Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 4,
+        "name" : "Reference",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 5,
+        "name" : "Actions, resources, and condition keys for AWS services",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      },
+      {
+        "@type" : "ListItem",
+        "position" : 6,
+        "name" : "Actions, resources, and condition keys for Amazon Lex",
+        "item" : "https://docs.aws.amazon.com/service-authorization/latest/reference/reference_policies_actions-resources-contextkeys.html"
+      }
+    ]
+}
+        </script>
+       </head>
+       <body>
+        <div id="main">
+         <div style="display: none">
+          <a href="/pdfs/service-authorization/latest/reference/service-authorization.pdf#list_lex" rel="noopener noreferrer" target="_blank" title="Open PDF">
+          </a>
+         </div>
+         <div class="breadcrumb" id="breadcrumbs">
+          <a href="/index.html">
+           Documentation
+          </a>
+          <a href="/iam/index.html">
+           Identity and Access Management
+          </a>
+          <a href="reference.html">
+           Service Authorization Reference
+          </a>
+         </div>
+         <div id="page-toc-src">
+          <a href="#list_lex-operations">
+           Operations
+          </a>
+          <a href="#list_lex-actions-as-permissions">
+           Actions
+          </a>
+          <a href="#list_lex-resources-for-iam-policies">
+           Resource types
+          </a>
+          <a href="#list_lex-policy-keys">
+           Condition keys
+          </a>
+         </div>
+         <div class="awsui-util-container" id="main-content">
+          <div id="main-col-body">
+           <awsdocs-language-banner data-service="$ctrl.pageService">
+           </awsdocs-language-banner>
+           <h1 class="topictitle" id="list_lex">
+            Actions, resources, and condition keys for Amazon Lex
+           </h1>
+           <div class="awsdocs-page-header-container">
+            <awsdocs-page-header>
+            </awsdocs-page-header>
+            <awsdocs-filter-selector id="awsdocs-filter-selector">
+            </awsdocs-filter-selector>
+           </div>
+           <p>
+            Amazon Lex (service prefix:
+            <code class="code">
+             lex
+            </code>
+            ) provides the following
+    service-specific operations, resources, actions, and condition keys for use in IAM permission
+    policies.
+           </p>
+           <p>
+            References:
+           </p>
+           <div class="itemizedlist">
+            <ul class="itemizedlist">
+             <li class="listitem">
+              <p>
+               Learn how to
+               <a href="https://docs.aws.amazon.com/lex/latest/dg/">
+                configure this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View a list of the
+               <a href="https://docs.aws.amazon.com/lex/latest/dg/API_Reference.html">
+                API operations available for
+            this service
+               </a>
+               .
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               Learn how to secure this service and its resources by
+               <a href="https://docs.aws.amazon.com/lex/latest/dg/access_permissions.html">
+                using IAM
+               </a>
+               permission policies.
+              </p>
+             </li>
+             <li class="listitem">
+              <p>
+               View the
+               <a href="https://servicereference.us-east-1.amazonaws.com/v1/lex/lex.json" rel="noopener noreferrer" target="_blank">
+                <span>
+                 programmatic service authorization
+            reference
+                </span>
+                <awsui-icon class="awsdocs-link-icon" name="external">
+                </awsui-icon>
+               </a>
+               for this service.
+              </p>
+             </li>
+            </ul>
+           </div>
+           <div class="highlights" id="inline-topiclist">
+            <h2 class="awsdocs-topiclist-title">
+             Topics
+            </h2>
+            <ul>
+             <li>
+              <p>
+               <a href="#list_lex-operations">
+                API operations defined by Amazon Lex
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_lex-actions-as-permissions">
+                Actions defined by Amazon Lex
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_lex-resources-for-iam-policies">
+                Resource types defined by Amazon Lex
+               </a>
+              </p>
+             </li>
+             <li>
+              <p>
+               <a href="#list_lex-policy-keys">
+                Condition keys for Amazon Lex
+               </a>
+              </p>
+             </li>
+            </ul>
+           </div>
+           <h2 id="list_lex-operations">
+            API operations defined by Amazon Lex
+           </h2>
+           <p>
+            The following table maps API operations to the IAM actions they authorize. Only condition keys that have static values for the given API and action are listed; for the full set of condition keys supported by each action, see the
+            <a href="#list_lex-actions-as-permissions">
+             Actions table
+            </a>
+            .
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e1">
+              <thead>
+               <tr>
+                <th>
+                 Operation
+                </th>
+                <th>
+                 SDK client
+                </th>
+                <th>
+                 IAM action
+                </th>
+                <th>
+                 Condition key
+                </th>
+                <th>
+                 Possible value(s)
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-CreateBotVersion">
+                 </span>
+                 CreateBotVersion
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-CreateBotVersion">
+                  lex:CreateBotVersion
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-CreateSlotTypeVersion">
+                 </span>
+                 CreateSlotTypeVersion
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-CreateSlotTypeVersion">
+                  lex:CreateSlotTypeVersion
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="10" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-DeleteBot">
+                 </span>
+                 DeleteBot
+                </p>
+               </td>
+               <td rowspan="10" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteBot">
+                  lex:DeleteBot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteBotAlias">
+                  lex:DeleteBotAlias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/dg/deploying-messaging-platform.html">
+                  lex:DeleteBotChannel
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_DeleteBotLocale.html">
+                  lex:DeleteBotLocale
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteBotVersion">
+                  lex:DeleteBotVersion
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_DeleteCustomVocabulary.html">
+                  lex:DeleteCustomVocabulary
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteIntent">
+                  lex:DeleteIntent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_DeleteResourcePolicy.html">
+                  lex:DeleteResourcePolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_DeleteSlot.html">
+                  lex:DeleteSlot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteSlotType">
+                  lex:DeleteSlotType
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-DeleteBotAlias">
+                 </span>
+                 DeleteBotAlias
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteBotAlias">
+                  lex:DeleteBotAlias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_DeleteResourcePolicy.html">
+                  lex:DeleteResourcePolicy
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-DeleteBotChannelAssociation">
+                 </span>
+                 DeleteBotChannelAssociation
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteBotChannelAssociation">
+                  lex:DeleteBotChannelAssociation
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-DeleteBotVersion">
+                 </span>
+                 DeleteBotVersion
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteBotVersion">
+                  lex:DeleteBotVersion
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-DeleteIntent">
+                 </span>
+                 DeleteIntent
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteIntent">
+                  lex:DeleteIntent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-DeleteIntentVersion">
+                 </span>
+                 DeleteIntentVersion
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteIntentVersion">
+                  lex:DeleteIntentVersion
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-DeleteSlotType">
+                 </span>
+                 DeleteSlotType
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteSlotType">
+                  lex:DeleteSlotType
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-DeleteSlotTypeVersion">
+                 </span>
+                 DeleteSlotTypeVersion
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteSlotTypeVersion">
+                  lex:DeleteSlotTypeVersion
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-DeleteUtterances">
+                 </span>
+                 DeleteUtterances
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteUtterances">
+                  lex:DeleteUtterances
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBot">
+                 </span>
+                 GetBot
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBot">
+                  lex:GetBot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBotAlias">
+                 </span>
+                 GetBotAlias
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBotAlias">
+                  lex:GetBotAlias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBotAliases">
+                 </span>
+                 GetBotAliases
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBotAliases">
+                  lex:GetBotAliases
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBotChannelAssociation">
+                 </span>
+                 GetBotChannelAssociation
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBotChannelAssociation">
+                  lex:GetBotChannelAssociation
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBotChannelAssociations">
+                 </span>
+                 GetBotChannelAssociations
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBotChannelAssociations">
+                  lex:GetBotChannelAssociations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBotVersions">
+                 </span>
+                 GetBotVersions
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBotVersions">
+                  lex:GetBotVersions
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBots">
+                 </span>
+                 GetBots
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBots">
+                  lex:GetBots
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBuiltinIntent">
+                 </span>
+                 GetBuiltinIntent
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBuiltinIntent">
+                  lex:GetBuiltinIntent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBuiltinIntents">
+                 </span>
+                 GetBuiltinIntents
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBuiltinIntents">
+                  lex:GetBuiltinIntents
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetBuiltinSlotTypes">
+                 </span>
+                 GetBuiltinSlotTypes
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetBuiltinSlotTypes">
+                  lex:GetBuiltinSlotTypes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetExport">
+                 </span>
+                 GetExport
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetExport">
+                  lex:GetExport
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetImport">
+                 </span>
+                 GetImport
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetImport">
+                  lex:GetImport
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetIntent">
+                 </span>
+                 GetIntent
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetIntent">
+                  lex:GetIntent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetIntentVersions">
+                 </span>
+                 GetIntentVersions
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetIntentVersions">
+                  lex:GetIntentVersions
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetIntents">
+                 </span>
+                 GetIntents
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetIntents">
+                  lex:GetIntents
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetMigration">
+                 </span>
+                 GetMigration
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetMigration">
+                  lex:GetMigration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetMigrations">
+                 </span>
+                 GetMigrations
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetMigrations">
+                  lex:GetMigrations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetSlotType">
+                 </span>
+                 GetSlotType
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetSlotType">
+                  lex:GetSlotType
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetSlotTypeVersions">
+                 </span>
+                 GetSlotTypeVersions
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetSlotTypeVersions">
+                  lex:GetSlotTypeVersions
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetSlotTypes">
+                 </span>
+                 GetSlotTypes
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetSlotTypes">
+                  lex:GetSlotTypes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-GetUtterancesView">
+                 </span>
+                 GetUtterancesView
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetUtterancesView">
+                  lex:GetUtterancesView
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-ListTagsForResource">
+                 </span>
+                 ListTagsForResource
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-ListTagsForResource">
+                  lex:ListTagsForResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-PutBot">
+                 </span>
+                 PutBot
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-PutBot">
+                  lex:PutBot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-PutBotAlias">
+                 </span>
+                 PutBotAlias
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-PutBotAlias">
+                  lex:PutBotAlias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-TagResource">
+                  lex:TagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-PutIntent">
+                 </span>
+                 PutIntent
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-PutIntent">
+                  lex:PutIntent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-PutSlotType">
+                 </span>
+                 PutSlotType
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-PutSlotType">
+                  lex:PutSlotType
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="22" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-StartImport">
+                 </span>
+                 StartImport
+                </p>
+               </td>
+               <td rowspan="22" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_CreateBot.html">
+                  lex:CreateBot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_CreateBotLocale.html">
+                  lex:CreateBotLocale
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/dg/vocab.html">
+                  lex:CreateCustomVocabulary
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_CreateIntent.html">
+                  lex:CreateIntent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_CreateSlot.html">
+                  lex:CreateSlot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_CreateSlotType.html">
+                  lex:CreateSlotType
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/dg/create-test-set-from-CSV.html">
+                  lex:CreateTestSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_DeleteBotLocale.html">
+                  lex:DeleteBotLocale
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_DeleteCustomVocabulary.html">
+                  lex:DeleteCustomVocabulary
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteIntent">
+                  lex:DeleteIntent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_DeleteSlot.html">
+                  lex:DeleteSlot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteSlotType">
+                  lex:DeleteSlotType
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-StartImport">
+                  lex:StartImport
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-TagResource">
+                  lex:TagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_UpdateBot.html">
+                  lex:UpdateBot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_UpdateBotLocale.html">
+                  lex:UpdateBotLocale
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/dg/vocab.html">
+                  lex:UpdateCustomVocabulary
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_UpdateIntent.html">
+                  lex:UpdateIntent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_UpdateSlot.html">
+                  lex:UpdateSlot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_UpdateSlotType.html">
+                  lex:UpdateSlotType
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/lexv2/latest/APIReference/API_UpdateTestSet.html">
+                  lex:UpdateTestSet
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_passrole.html">
+                  iam:PassRole
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 iam:PassedToService
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 lexv2.amazonaws.com
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-TagResource">
+                 </span>
+                 TagResource
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-TagResource">
+                  lex:TagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-models-UntagResource">
+                 </span>
+                 UntagResource
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-models
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-UntagResource">
+                  lex:UntagResource
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-runtime-DeleteSession">
+                 </span>
+                 DeleteSession
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-runtime
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-DeleteSession">
+                  lex:DeleteSession
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-runtime-GetSession">
+                 </span>
+                 GetSession
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-runtime
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-GetSession">
+                  lex:GetSession
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-runtime-PostContent">
+                 </span>
+                 PostContent
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-runtime
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-PostContent">
+                  lex:PostContent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-runtime-PostText">
+                 </span>
+                 PostText
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-runtime
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-PostText">
+                  lex:PostText
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-operation-lex-runtime-PutSession">
+                 </span>
+                 PutSession
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 lex-runtime
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-action-PutSession">
+                  lex:PutSession
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_lex-actions-as-permissions">
+            Actions defined by Amazon Lex
+           </h2>
+           <p>
+            You can specify the following actions in the
+            <code class="code">
+             Action
+            </code>
+            element of an IAM
+        policy statement. For each action, the table lists the resource types and condition keys
+        supported by that action. Use policies to grant permissions to perform an operation in AWS.
+        When you use an action in a policy, you usually allow or deny access to the API operation or CLI
+        command with the same name. However, in some cases, a single action controls access to more
+        than one operation. Alternatively, some operations require several different actions.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e2">
+              <thead>
+               <tr>
+                <th>
+                 Actions
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Resource types (*required)
+                </th>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Access level
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-CreateBotVersion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_CreateBotVersion.html">
+                  CreateBotVersion
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Creates a new version based on the $LATEST version of the specified bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-CreateIntentVersion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_CreateIntentVersion.html">
+                  CreateIntentVersion
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Creates a new version based on the $LATEST version of the specified intent
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-intentversion">
+                  intent version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-CreateSlotTypeVersion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_CreateSlotTypeVersion.html">
+                  CreateSlotTypeVersion
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Creates a new version based on the $LATEST version of the specified slot type
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-slottypeversion">
+                  slottype version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteBot">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_DeleteBot.html">
+                  DeleteBot
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Deletes all versions of a bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteBotAlias">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_DeleteBotAlias.html">
+                  DeleteBotAlias
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Deletes an alias for a specific bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteBotChannelAssociation">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_DeleteBotChannelAssociation.html">
+                  DeleteBotChannelAssociation
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Deletes the association between a Amazon Lex bot alias and a messaging platform
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-channel">
+                  channel*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteBotVersion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_DeleteBotVersion.html">
+                  DeleteBotVersion
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Deletes a specific version of a bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteIntent">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_DeleteIntent.html">
+                  DeleteIntent
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Deletes all versions of an intent
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-intentversion">
+                  intent version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteIntentVersion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_DeleteIntentVersion.html">
+                  DeleteIntentVersion
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Deletes a specific version of an intent
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-intentversion">
+                  intent version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteSession">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_runtime_DeleteSession.html">
+                  DeleteSession
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Removes session information for a specified bot, alias, and user ID
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteSlotType">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_DeleteSlotType.html">
+                  DeleteSlotType
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Deletes all versions of a slot type
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-slottypeversion">
+                  slottype version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteSlotTypeVersion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_DeleteSlotTypeVersion.html">
+                  DeleteSlotTypeVersion
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Deletes a specific version of a slot type
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-slottypeversion">
+                  slottype version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-DeleteUtterances">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_DeleteUtterances.html">
+                  DeleteUtterances
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Deletes the information Amazon Lex maintains for utterances on a specific bot and userId
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBot">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBot.html">
+                  GetBot
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Returns information for a specific bot. In addition to the bot name, the bot version or alias is required
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBotAlias">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBotAlias.html">
+                  GetBotAlias
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Returns information about a Amazon Lex bot alias
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBotAliases">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBotAliases.html">
+                  GetBotAliases
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Returns a list of aliases for a given Amazon Lex bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBotChannelAssociation">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBotChannelAssociation.html">
+                  GetBotChannelAssociation
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Returns information about the association between a Amazon Lex bot and a messaging platform
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-channel">
+                  channel*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBotChannelAssociations">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBotChannelAssociations.html">
+                  GetBotChannelAssociations
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Returns a list of all of the channels associated with a single bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-channel">
+                  channel*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBotVersions">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBotVersions.html">
+                  GetBotVersions
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Returns information for all versions of a specific bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBots">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBots.html">
+                  GetBots
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Returns information for the $LATEST version of all bots, subject to filters provided by the client
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBuiltinIntent">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBuiltinIntent.html">
+                  GetBuiltinIntent
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Returns information about a built-in intent
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBuiltinIntents">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBuiltinIntents.html">
+                  GetBuiltinIntents
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Gets a list of built-in intents that meet the specified criteria
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetBuiltinSlotTypes">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetBuiltinSlotTypes.html">
+                  GetBuiltinSlotTypes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Gets a list of built-in slot types that meet the specified criteria
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetExport">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetExport.html">
+                  GetExport
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Exports Amazon Lex Resource in a requested format
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetImport">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetImport.html">
+                  GetImport
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Gets information about an import job started with StartImport
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetIntent">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetIntent.html">
+                  GetIntent
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Returns information for a specific intent. In addition to the intent name, you must also specify the intent version
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-intentversion">
+                  intent version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetIntentVersions">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetIntentVersions.html">
+                  GetIntentVersions
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Returns information for all versions of a specific intent
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-intentversion">
+                  intent version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetIntents">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetIntents.html">
+                  GetIntents
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Returns information for the $LATEST version of all intents, subject to filters provided by the client
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetMigration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetMigration.html">
+                  GetMigration
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to view an ongoing or completed migration
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetMigrations">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetMigrations.html">
+                  GetMigrations
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Grants permission to view list of migrations from Amazon Lex v1 to Amazon Lex v2
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetSession">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_runtime_GetSession.html">
+                  GetSession
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Returns session information for a specified bot, alias, and user ID
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetSlotType">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetSlotType.html">
+                  GetSlotType
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Returns information about a specific version of a slot type. In addition to specifying the slot type name, you must also specify the slot type version
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-slottypeversion">
+                  slottype version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetSlotTypeVersions">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetSlotTypeVersions.html">
+                  GetSlotTypeVersions
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Returns information for all versions of a specific slot type
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-slottypeversion">
+                  slottype version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetSlotTypes">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetSlotTypes.html">
+                  GetSlotTypes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Returns information for the $LATEST version of all slot types, subject to filters provided by the client
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-GetUtterancesView">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_GetUtterancesView.html">
+                  GetUtterancesView
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Returns a view of aggregate utterance data for versions of a bot for a recent time period
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 List
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-ListTagsForResource">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_ListTagsForResource.html">
+                  ListTagsForResource
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Lists tags for a Lex resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Read
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-channel">
+                  channel
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-PostContent">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_runtime_PostContent.html">
+                  PostContent
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Sends user input (text or speech) to Amazon Lex
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-PostText">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_runtime_PostText.html">
+                  PostText
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Sends user input (text-only) to Amazon Lex
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-PutBot">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_PutBot.html">
+                  PutBot
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Creates or updates the $LATEST version of a Amazon Lex conversational bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-PutBotAlias">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_PutBotAlias.html">
+                  PutBotAlias
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Creates or updates an alias for the specific bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-PutIntent">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_PutIntent.html">
+                  PutIntent
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Creates or updates the $LATEST version of an intent
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-intentversion">
+                  intent version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-PutSession">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_runtime_PutSession.html">
+                  PutSession
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Creates a new session or modifies an existing session with an Amazon Lex bot
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-PutSlotType">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_PutSlotType.html">
+                  PutSlotType
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Creates or updates the $LATEST version of a slot type
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-slottypeversion">
+                  slottype version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-StartImport">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_StartImport.html">
+                  StartImport
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Starts a job to import a resource to Amazon Lex
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="2" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-StartMigration">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_StartMigration.html">
+                  StartMigration
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Grants permission to migrate a bot from Amazon Lex v1 to Amazon Lex v2
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botversion">
+                  bot version*
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td rowspan="1" tabindex="-1">
+                <p>
+                 Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-TagResource">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_TagResource.html">
+                  TagResource
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Adds or overwrites tags to a Lex resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-channel">
+                  channel
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 <span id="list_lex-action-UntagResource">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_UntagResource.html">
+                  UntagResource
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Removes tags from a Lex resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-bot">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td rowspan="3" tabindex="-1">
+                <p>
+                 Tagging, Write
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-botalias">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-resource-channel">
+                  channel
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_RequestTag___TagKey_">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+                <p>
+                 <a href="#list_lex-aws_TagKeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_lex-resources-for-iam-policies">
+            Resource types defined by Amazon Lex
+           </h2>
+           <p>
+            The following resource types are defined by this service and can be used in the
+            <code class="code">
+             Resource
+            </code>
+            element of IAM permission policy statements.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e3">
+              <thead>
+               <tr>
+                <th>
+                 Resource types
+                </th>
+                <th>
+                 ARN
+                </th>
+                <th>
+                 Condition keys
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-resource-bot">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_BotMetadata.html">
+                  bot
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:lex:${Region}:${Account}:bot/${BotId}, arn:${Partition}:lex:${Region}:${Account}:bot:${BotName}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-resource-botalias">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_BotAliasMetadata.html">
+                  bot alias
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:lex:${Region}:${Account}:bot-alias/${BotId}/${BotAliasId}, arn:${Partition}:lex:${Region}:${Account}:bot:${BotName}:${BotAlias}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-resource-botversion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_BotMetadata.html">
+                  bot version
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:lex:${Region}:${Account}:bot:${BotName}:${BotVersion}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-resource-channel">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_BotChannelAssociation.html">
+                  channel
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:lex:${Region}:${Account}:bot-channel:${BotName}:${BotAlias}:${ChannelName}
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 <a href="#list_lex-aws_ResourceTag___TagKey_">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-resource-intentversion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_Intent.html">
+                  intent version
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:lex:${Region}:${Account}:intent:${IntentName}:${IntentVersion}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-resource-slottypeversion">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/API_SlotTypeMetadata.html">
+                  slottype version
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 arn:${Partition}:lex:${Region}:${Account}:slottype:${SlotName}:${SlotVersion}
+                </p>
+               </td>
+               <td tabindex="-1">
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <h2 id="list_lex-policy-keys">
+            Condition keys for Amazon Lex
+           </h2>
+           <p>
+            Amazon Lex defines the following condition keys that can be used in the
+            <code class="code">
+             Condition
+            </code>
+            element of an IAM policy.
+           </p>
+           <div class="table-container">
+            <div class="table-contents disable-scroll">
+             <table id="d0e4">
+              <thead>
+               <tr>
+                <th>
+                 Condition keys
+                </th>
+                <th>
+                 Description
+                </th>
+                <th>
+                 Type
+                </th>
+               </tr>
+              </thead>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-aws_RequestTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-requesttag">
+                  aws:RequestTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access based on the tags in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-aws_ResourceTag___TagKey_">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-resourcetag">
+                  aws:ResourceTag/${TagKey}
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access by the tags attached to a Lex resource
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-aws_TagKeys">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-tagkeys">
+                  aws:TagKeys
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Filters access based on the set of tag keys in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-lex_associatedIntents">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/security_iam_service-with-iam.html">
+                  lex:associatedIntents
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Enables you to control access based on the intents included in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-lex_associatedSlotTypes">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/security_iam_service-with-iam.html">
+                  lex:associatedSlotTypes
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Enables you to control access based on the slot types included in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 ArrayOfString
+                </p>
+               </td>
+              </tr>
+              <tr>
+               <td tabindex="-1">
+                <p>
+                 <span id="list_lex-lex_channelType">
+                 </span>
+                 <a href="https://docs.aws.amazon.com/lex/latest/dg/security_iam_service-with-iam.html">
+                  lex:channelType
+                 </a>
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 Enables you to control access based on the channel type included in the request
+                </p>
+               </td>
+               <td tabindex="-1">
+                <p>
+                 String
+                </p>
+               </td>
+              </tr>
+             </table>
+            </div>
+           </div>
+           <awsdocs-copyright class="copyright-print">
+           </awsdocs-copyright>
+           <awsdocs-thumb-feedback right-edge="{{$ctrl.thumbFeedbackRightEdge}}">
+           </awsdocs-thumb-feedback>
+          </div>
+          <noscript>
+           <div>
+            <div>
+             <div>
+              <div id="js_error_message">
+               <p>
+                <img alt="Warning" src="https://d1ge0kk1l5kms0.cloudfront.net/images/G/01/webservices/console/warning.png"/>
+                <strong>
+                 Javascript is disabled or is unavailable in your browser.
+                </strong>
+               </p>
+               <p>
+                To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions.
+               </p>
+              </div>
+             </div>
+            </div>
+           </div>
+          </noscript>
+          <div class="awsui-util-font-size-0" id="main-col-footer">
+           <div id="doc-conventions">
+            <a href="/general/latest/gr/docconventions.html" target="_top">
+             Document Conventions
+            </a>
+           </div>
+           <div class="prev-next">
+            <div accesskey="p" class="prev-link" href="./list_kinesis-video-streams.html" id="previous">
+             Amazon Kinesis Video Streams (kinesisvideo)
+            </div>
+            <div accesskey="n" class="next-link" href="./list_lex-v2.html" id="next">
+             Amazon Lex V2 (lex)
+            </div>
+           </div>
+          </div>
+          <awsdocs-page-utilities>
+          </awsdocs-page-utilities>
+         </div>
+         <div id="quick-feedback-yes" style="display: none;">
+          <div class="title">
+           Did this page help you? - Yes
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know we're doing a good job!
+           </p>
+           <p>
+            If you've got a moment, please tell us what we did right so we can do more of it.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_lex.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+         <div id="quick-feedback-no" style="display: none;">
+          <div class="title">
+           Did this page help you? - No
+          </div>
+          <div class="content">
+           <p>
+            Thanks for letting us know this page needs work. We're sorry we let you down.
+           </p>
+           <p>
+            If you've got a moment, please tell us how we can make the documentation better.
+           </p>
+           <p>
+            <awsui-button click="linkClick($event)" href="https://docs.aws.amazon.com/forms/aws-doc-feedback?hidden_service_name=Service Authorization Docs&amp;topic_url=https://docs.aws.amazon.com/en_us/service-authorization/latest/reference/list_lex.html" id="fblink" rel="noopener noreferrer" target="_blank" text="Feedback">
+            </awsui-button>
+           </p>
+          </div>
+         </div>
+        </div>
+       </body>
+      </div>
+     </awsdocs-view>
+     <div class="page-loading-indicator" id="page-loading-indicator">
+      <awsui-spinner size="large">
+      </awsui-spinner>
+     </div>
+    </div>
+    <div dom-region="tools" id="tools-panel">
+     <awsdocs-tools-panel id="awsdocs-tools-panel">
+     </awsdocs-tools-panel>
+    </div>
+   </awsui-app-layout>
+   <awsdocs-cookie-banner class="doc-cookie-banner">
+   </awsdocs-cookie-banner>
+  </div>
+ </body>
+</html>
