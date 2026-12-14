@@ -9,6 +9,37 @@ import sys
 
 logger = logging.getLogger(__name__)
 
+# The access levels Policy Sentry stores, from highest to lowest impact. The AWS Service Authorization Reference
+# can list more than one level for an action in the same cell (for example "Permissions management, Write" or
+# "Tagging, Write"). In that case the highest-impact level is used, which matches the IsPermissionManagement /
+# IsTaggingOnly flags of the AWS Service Reference.
+ACCESS_LEVELS_BY_IMPACT = ("Permissions management", "Tagging", "Write", "List", "Read")
+
+
+def normalize_access_level(provided_access_level: str) -> str | None:
+    """
+    Return the single access level for the text scraped from the documentation.
+
+    "Write" -> "Write", "Permissions management, Write" -> "Permissions management".
+    Returns None if the text does not contain a known access level.
+    """
+    parts = {part.strip().lower() for part in provided_access_level.split(",") if part.strip()}
+    for level in ACCESS_LEVELS_BY_IMPACT:
+        if level.lower() in parts:
+            return level
+    return None
+
+
+def explicit_access_level_override(service_override_config: dict[str, list[str]], action_name: str) -> str | None:
+    """Return the access level that the override config sets for this action, or None if it sets none."""
+    try:
+        for access_level, actions_list in service_override_config.items():
+            if action_name.lower() in actions_list:
+                return access_level
+    except AttributeError as a_e:
+        logger.debug(f"AttributeError: {a_e}\nService overrides config is {service_override_config}")
+    return None
+
 
 def override_access_level(
     service_override_config: dict[str, list[str]],
@@ -79,25 +110,14 @@ def determine_access_level_override(
         provided_access_level: The access level provided in the scraping process
         service_override_config: Specific to each service. returned by get_action_overrides_from_yml
     """
-    # overrides = get_action_overrides_from_yml(service)
-    # To reduce memory, this should be used in the table building,
-    # and then run the rest of this for if else statement eval later.
-    # Using str.lower to make sure we don't get failing cases if there are
-    # minor capitalization differences
-    provided_access_level_lower = provided_access_level.lower()
-    if provided_access_level_lower == "read":
-        override_decision = override_access_level(service_override_config, action_name.lower(), "Read")
-    elif provided_access_level_lower == "write":
-        override_decision = override_access_level(service_override_config, action_name.lower(), "Write")
-    elif provided_access_level_lower == "list":
-        override_decision = override_access_level(service_override_config, action_name.lower(), "List")
-    elif provided_access_level_lower == "permissions management":
-        override_decision = override_access_level(
-            service_override_config, action_name.lower(), "Permissions management"
-        )
-    elif provided_access_level_lower == "tagging":
-        override_decision = override_access_level(service_override_config, action_name.lower(), "Tagging")
-    else:
+    # An explicit override in the YAML file wins, whatever the documentation says (even a combined level).
+    explicit = explicit_access_level_override(service_override_config, action_name)
+    if explicit:
+        return explicit if explicit != provided_access_level else None
+    # No override for this action: use the documented level, reduced to a single level if AWS lists several.
+    # Using str.lower to make sure we don't get failing cases if there are minor capitalization differences.
+    normalized = normalize_access_level(provided_access_level)
+    if normalized is None:
         logger.debug(
             "Unknown error - determine_override_status() can't determine the access level of %s:%s during "
             "the scraping process. The provided access level was %s. Exiting...",
@@ -106,4 +126,4 @@ def determine_access_level_override(
             provided_access_level,
         )
         sys.exit()
-    return override_decision
+    return normalized if normalized != provided_access_level else None
