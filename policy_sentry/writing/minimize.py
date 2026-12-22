@@ -90,12 +90,19 @@ def minimize_statement_actions(
                 continue
             # If the action name is not empty
             if prefix not in denied_prefixes:
-                minimized_actions.add(prefix if prefix in desired_actions else f"{prefix}*")
+                # Only the action itself can be listed without a wildcard. A shorter desired action that happens to
+                # be a prefix of this one would otherwise swallow it, since the wildcard-free form grants only itself.
+                minimized_actions.add(prefix if prefix == action else f"{prefix}*")
                 found_prefix = True
                 break
 
         if not found_prefix:
             logger.debug(f"Could not find suitable prefix. Defaulting to {prefixes[-1]}")
             minimized_actions.add(prefixes[-1])
+    # An action listed in full is redundant when a wildcard in the result already covers it
+    wildcard_prefixes = tuple(action[:-1] for action in minimized_actions if action.endswith("*"))
+    minimized_actions = {
+        action for action in minimized_actions if action.endswith("*") or not action.startswith(wildcard_prefixes)
+    }
     # sort the actions
     return sorted(minimized_actions)
