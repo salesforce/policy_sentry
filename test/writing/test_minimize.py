@@ -1,3 +1,4 @@
+import fnmatch
 import unittest
 import json
 from policy_sentry.writing.sid_group import SidGroup
@@ -65,6 +66,31 @@ class MinimizeWildcardActionsTestCase(unittest.TestCase):
             sorted(minimize_statement_actions(actions_to_minimize, all_actions, minchars)),
             sorted(desired_result),
         )
+
+    def test_minimize_statement_actions_keeps_action_that_extends_another_desired_action(self):
+        """An action that is a prefix of another desired action must not hide the longer one"""
+        all_actions = {
+            "svc:listgroupmembers",
+            "svc:listgroups",
+            "svc:listgroupsformember",
+            "svc:listusers",
+        }
+        desired = ["svc:ListGroups", "svc:ListGroupsForMember"]
+        minimized = minimize_statement_actions(desired, all_actions)
+        self.assertEqual(minimized, ["svc:listgroups*"])
+
+    def test_minimize_statement_actions_keeps_exact_action_when_longer_one_is_denied(self):
+        all_actions = {"svc:listgroups", "svc:listgroupsformember", "svc:listusers"}
+        minimized = minimize_statement_actions(["svc:listgroups"], all_actions)
+        self.assertEqual(minimized, ["svc:listgroups"])
+
+    def test_minimize_statement_actions_covers_every_desired_action_and_nothing_else(self):
+        all_actions = get_all_actions(lowercase=True)
+        desired = {"ds-data:listgroups", "ds-data:listgroupsformember", "ds-data:creategroup"}
+        for minchars in (None, 0, 3):
+            minimized = minimize_statement_actions(desired, all_actions, minchars)
+            granted = {action for action in all_actions if any(fnmatch.fnmatchcase(action, p) for p in minimized)}
+            self.assertEqual(granted, desired, f"minchars={minchars}: {minimized}")
 
     def test_minimize_rw_same_one(self):
         cfg = {
