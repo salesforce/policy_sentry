@@ -9,7 +9,6 @@ from typing import Any
 
 from policy_sentry.querying.actions import get_actions_for_service
 from policy_sentry.querying.all import get_all_actions
-from policy_sentry.util.policy_files import get_actions_from_statement
 
 logger = logging.getLogger(__name__)
 
@@ -75,6 +74,21 @@ def determine_actions_to_expand(action_list: list[str]) -> list[str]:
     return new_action_list
 
 
+def _get_action_clause(statement: dict[str, Any]) -> list[str]:
+    """
+    Get the content of the NotAction or Action element of a statement as a list, regardless of the statement's Effect
+
+    Arguments:
+        statement: dictionary containing a statement of an AWS IAM Policy
+    Returns:
+        List: A list of actions
+    """
+    clause = statement["NotAction"] if "NotAction" in statement else statement.get("Action")
+    if isinstance(clause, str):
+        return [clause]
+    return clause if isinstance(clause, list) else []
+
+
 def get_expanded_policy(policy: dict[str, Any]) -> dict[str, Any]:
     """
     Given a policy, expand the * Actions in IAM policy files to improve readability
@@ -88,13 +102,10 @@ def get_expanded_policy(policy: dict[str, Any]) -> dict[str, Any]:
 
     modified_statement = modified_policy["Statement"]
     if isinstance(modified_statement, dict):
-        requested_actions = get_actions_from_statement(modified_statement)
+        requested_actions = _get_action_clause(modified_statement)
         expanded_actions = determine_actions_to_expand(requested_actions)
         if "NotAction" in modified_statement:
-            if isinstance(modified_statement["NotAction"], list):
-                modified_statement["NotAction"] = expanded_actions
-            elif isinstance(modified_statement["NotAction"], str):
-                modified_statement["NotAction"] = []
+            modified_statement["NotAction"] = expanded_actions
             logger.warning(
                 "NotAction is in the statement. Policy Sentry will expand any wildcard actions "
                 "that are in the NotAction list, but it will not factor the NotAction actions into any analysis about "
@@ -106,13 +117,10 @@ def get_expanded_policy(policy: dict[str, Any]) -> dict[str, Any]:
     # Otherwise it will be a list of Sids
     elif isinstance(modified_statement, list):
         for statement in modified_statement:
-            requested_actions = get_actions_from_statement(statement)
+            requested_actions = _get_action_clause(statement)
             expanded_actions = determine_actions_to_expand(requested_actions)
             if "NotAction" in statement:
-                if isinstance(statement["NotAction"], list):
-                    statement["NotAction"] = expanded_actions
-                elif isinstance(statement["NotAction"], str):
-                    statement["NotAction"] = []
+                statement["NotAction"] = expanded_actions
                 logger.warning(
                     "NotAction is in the statement. Policy Sentry will expand any wildcard actions "
                     "that are in the NotAction list, but it will not factor the NotAction actions into any analysis "
