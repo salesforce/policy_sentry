@@ -217,16 +217,15 @@
              </li>
              <li class="listitem">
               <p>
-               View the
+               Automated tools and AI agents should use this service's
                <a href="https://servicereference.us-east-1.amazonaws.com/v1/elasticache/elasticache.json" rel="noopener noreferrer" target="_blank">
                 <span>
-                 programmatic service authorization
-            reference
+                 machine-readable authorization reference (JSON)
                 </span>
                 <awsui-icon class="awsdocs-link-icon" name="external">
                 </awsui-icon>
                </a>
-               for this service.
+               to retrieve structured authorization metadata.
               </p>
              </li>
             </ul>
@@ -2872,6 +2871,28 @@
         command with the same name. However, in some cases, a single action controls access to more
         than one operation. Alternatively, some operations require several different actions.
            </p>
+           <div class="awsdocs-note">
+            <div class="awsdocs-note-title">
+             <awsui-icon name="status-info" variant="link">
+             </awsui-icon>
+             <div class="awsdocs-block-title">
+              Note
+             </div>
+            </div>
+            <div class="awsdocs-note-text">
+             <p>
+              When you create an ElastiCache policy in IAM you must use the "*" wildcard character for the Resource block. For information about using the following ElastiCache API actions in an IAM policy, see
+              <a href="https://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/UsingIAM.html#UsingIAM.ElastiCacheActions">
+               ElastiCache Actions and IAM
+              </a>
+              in the
+              <em>
+               Amazon ElastiCache User Guide
+              </em>
+              .
+             </p>
+            </div>
+           </div>
            <div class="table-container">
             <div class="table-contents disable-scroll">
              <table id="d0e2">
@@ -11910,6 +11931,20 @@
             </code>
             element of IAM permission policy statements.
            </p>
+           <div class="awsdocs-note">
+            <div class="awsdocs-note-title">
+             <awsui-icon name="status-info" variant="link">
+             </awsui-icon>
+             <div class="awsdocs-block-title">
+              Note
+             </div>
+            </div>
+            <div class="awsdocs-note-text">
+             <p>
+              The resource name in the ARN string should be lowercase to be effective.
+             </p>
+            </div>
+           </div>
            <div class="table-container">
             <div class="table-contents disable-scroll">
              <table id="d0e4">
@@ -12580,6 +12615,31 @@
             </code>
             element of an IAM policy.
            </p>
+           <div class="awsdocs-note">
+            <div class="awsdocs-note-title">
+             <awsui-icon name="status-info" variant="link">
+             </awsui-icon>
+             <div class="awsdocs-block-title">
+              Note
+             </div>
+            </div>
+            <div class="awsdocs-note-text">
+             <p>
+              To construct Condition elements using condition keys of String type, use the case insensitive condition operators StringEqualsIgnoreCase or StringNotEqualsIgnoreCase to compare a key to a string value.
+             </p>
+             <p>
+              For information about conditions in an IAM policy to control access to ElastiCache, see
+              <a href="https://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/UsingIAM.html#UsingIAM.Keys">
+               ElastiCache Keys
+              </a>
+              in the
+              <em>
+               Amazon ElastiCache User Guide
+              </em>
+              .
+             </p>
+            </div>
+           </div>
            <div class="table-container">
             <div class="table-contents disable-scroll">
              <table id="d0e5">
