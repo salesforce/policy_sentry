@@ -53,6 +53,10 @@ def get_actions_from_policy(data: dict[str, Any]) -> list[str]:
 
     new_actions_list = []
     for action in actions_list:
+        # A wildcard matches several actions, so leave it to the caller to expand it
+        if "*" in action:
+            new_actions_list.append(action)
+            continue
         service, action_name = action.split(":")
         action_data = get_action_data(service, action_name)
         service_data = action_data.get(service)

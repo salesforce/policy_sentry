@@ -1,6 +1,7 @@
 import os
 import unittest
 import json
+from policy_sentry.analysis.expand import determine_actions_to_expand
 from policy_sentry.util.policy_files import (
     get_actions_from_json_policy_file,
     get_actions_from_policy,
@@ -105,6 +106,25 @@ class PolicyFilesTestCase(unittest.TestCase):
             "iam:UpdateAccessKey",
         ]
         self.assertListEqual(requested_actions, desired_actions)
+
+    def test_get_actions_from_policy_keeps_wildcards(self):
+        """util.policy_files.get_actions_from_policy: Verify that wildcard actions are not reduced to one action"""
+        for actions, expected in [
+            ("*", ["*"]),
+            (["cloud9:*"], ["cloud9:*"]),
+            (["s3:Get*", "s3:putobject"], ["s3:Get*", "s3:PutObject"]),
+            (["s3:*Object"], ["s3:*Object"]),
+        ]:
+            with self.subTest(actions=actions):
+                policy = {"Statement": [{"Effect": "Allow", "Action": actions, "Resource": "*"}]}
+                self.assertListEqual(get_actions_from_policy(policy), expected)
+
+    def test_expand_actions_from_policy(self):
+        """util.policy_files.get_actions_from_policy: Verify that the result can be expanded, as in the docs"""
+        policy = {"Statement": [{"Effect": "Allow", "Action": ["cloud9:*"], "Resource": "*"}]}
+        expanded_actions = determine_actions_to_expand(get_actions_from_policy(policy))
+        self.assertIn("cloud9:CreateEnvironmentEC2", expanded_actions)
+        self.assertIn("cloud9:UpdateUserSettings", expanded_actions)
 
     def test_get_sid_names_from_policy(self):
         """util.policy_files.get_sid_names_from_policy"""
